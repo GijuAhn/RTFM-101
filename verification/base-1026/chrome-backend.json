@@ -1,0 +1,20 @@
+{
+  "channel": "chrome",
+  "version": "160.0.8195.19",
+  "resumed": [
+    "S08-2",
+    "D15-3b",
+    "N18-2b",
+    "Q24-3b"
+  ],
+  "external": [],
+  "failures": [],
+  "artifact": "783b9860193957f6885ca02099e674d13dae7a3538dd528b58ffa6120604a7a8",
+  "scope": [
+    "six topic searches",
+    "four interrupted tasks including draft and hint",
+    "SFTP, detached Compose volume, partial proxy recovery, open transaction with pending writer",
+    "alternate SQL, schema and HTML as text",
+    "375px document width"
+  ]
+}

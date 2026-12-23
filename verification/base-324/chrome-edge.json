@@ -1,0 +1,18 @@
+{
+  "browser": "160.0.8195.19",
+  "artifact": "16b6eabb78d6c27b7c2f1412d25f548c06da785b65f0afc41a4aa013e7ca380e",
+  "results": [
+    "36 level lists, keyboard start and exit",
+    "both track badges, selected level and difficulty filters",
+    "difficulty plus keyword, unlink survival, tar and gzip reload, resume badge",
+    "option search, cp -r rejection, cp -pr pass and tree metadata reload",
+    "chmod x vs X, manual repair, umask after reload",
+    "history, editing, unknown commands, virtual paths, offline and inert markup",
+    "interrupt, timeout, output cap, retry, reset while executing",
+    "task, suffix and topic isolation",
+    "Vim buffer and mode restore, shared file",
+    "reload during modify/delete conflict",
+    "last exercise restore and 375px guidance toggle with draft/output",
+    "direct file open, no remote requests or script errors"
+  ]
+}

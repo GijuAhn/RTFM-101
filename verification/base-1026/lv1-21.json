@@ -1,0 +1,3591 @@
+[
+  {
+    "id": "T01-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "현재 위치 조회"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T01-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "/lab/work/in 절대 경로 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T01-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 위치"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T01-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "이웃 목록",
+      "최종 위치"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T01-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "start/guide 안내 읽기"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T01-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "start/.route 안내 읽기",
+      "최종 위치"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T01-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "blue/in/guide 안내 읽기"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T01-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 위치"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T01-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 위치"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T02-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목표 구조와 내용",
+      "다른 파일과 내용 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T02-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목표 구조와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T02-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목표 구조와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T02-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목표 구조와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T02-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목표 구조와 내용",
+      "다른 파일과 내용 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T02-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목표 구조와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T02-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목표 구조와 내용",
+      "다른 파일과 내용 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T02-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목표 구조와 내용",
+      "다른 파일과 내용 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T02-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목표 구조와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T03-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "report.txt의 내용과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T03-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "report.txt의 내용과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T03-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "report.txt의 내용과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T03-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "report.txt의 내용과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T03-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "report.txt의 내용과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T03-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "report.txt의 내용과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T03-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "report.txt의 내용과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T03-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "report.txt의 내용과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T03-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "report.txt의 내용과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T04-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "저장된 내용",
+      "Vim 편집·저장·종료"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T04-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "저장된 내용",
+      "Vim 편집·저장·종료"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T04-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "저장된 내용",
+      "Vim 편집·저장·종료",
+      "잘못된 편집 취소"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T04-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "저장된 내용",
+      "Vim 편집·저장·종료",
+      "주석과 다른 항목 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T04-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "저장된 내용",
+      "Vim 편집·저장·종료",
+      "주석과 다른 항목 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T04-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "저장된 내용",
+      "Vim 편집·저장·종료"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T04-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "저장된 내용",
+      "Vim 편집·저장·종료"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T04-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "저장된 내용",
+      "Vim 편집·저장·종료"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T04-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "저장된 내용",
+      "Vim 편집·저장·종료"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T05-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "ops 대상과 포트",
+      "ops에서 B 접속"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T05-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "ops 대상과 포트",
+      "ops에서 B 접속"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T05-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 연결과 위치"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T05-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 연결과 위치"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T05-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "B check 파일",
+      "B 실행 기록",
+      "A 호스트 원상태"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T05-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "기존 B.log 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T05-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "ops에서 B 접속",
+      "연결 대상 조회"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T05-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 연결과 위치",
+      "기존 A와 두 탭 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T05-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "A 실행 기록",
+      "B 실행 기록"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T06-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "변수 확장으로 정확히 읽기"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T06-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "변수 확장으로 정확히 읽기",
+      "유사 경로 제외"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T06-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "정상 출력 파일",
+      "오류 순서와 누적"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T06-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "오류 순서와 누적"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T06-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "build 0"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T06-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "build 1",
+      "build 0"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T06-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "변수 확장으로 정확히 읽기",
+      "유사 경로 제외"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T06-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "오류 순서와 누적"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T06-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "build 0 · test 1",
+      "build 0 · test 0"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T07-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인자 [\"two  words\",\"extra\"]"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T07-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인자 []"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T07-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인자 [\"one\",\"lost\",\"two\"]"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T07-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인자 [\"a b\",\"absent\",\"two\"]",
+      "인자 [\"one\",\"no file\"]"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T07-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인자 [\"violet\",\"t w\"]",
+      "인자 []"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T07-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인자 []",
+      "인자 [\"x\"]"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T07-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인자 [\"\"]"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T07-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인자 [\"one\",\"blank\",\"no\",\"one\",\"blank\"]",
+      "인자 [\"a b\",\"a b\",\"two\"]"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T07-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인자 [\"x\",\"no\",\"bad\",\"y\"]",
+      "인자 [\"bad\"]"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T08-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최소 비트와 접근 검증"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T08-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최소 비트와 접근 검증"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T08-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "지정 실행만 중단",
+      "입력 복구"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T08-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "파일 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T08-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "입력과 완료 건 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T08-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "전체 결과 완성"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T08-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최소 비트와 접근 검증",
+      "다른 비트와 내용 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T08-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "지정 실행만 중단",
+      "입력 복구",
+      "A의 진행 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T08-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "입력과 완료 건 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T09-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "분석 결과와 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T09-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "분석 결과와 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T09-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "분석 결과와 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T09-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "분석 결과와 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T09-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "r7 전후 기록"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T09-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "로그 조사와 원인 복구",
+      "r7 전후 기록"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T09-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "분석 결과와 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T09-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "분석 결과와 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T09-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "r8 전후 동일"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T10-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "사전 검사 A B C",
+      "사전 검사 X Y"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T10-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "사전 검사 A B C",
+      "사전 검사 X Y"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T10-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "이전 값 복구",
+      "중복 쓰기와 실패 대상 변경 없음"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T10-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "이전 값 복구"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T10-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복구와 재실행 기록",
+      "정상·동료 작업 보호"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T10-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복구와 재실행 기록",
+      "정상·동료 작업 보호"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T10-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "사전 검사 A B C",
+      "사전 검사 Z A"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T10-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "중복 쓰기와 실패 대상 변경 없음"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T10-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "기록과 원인 조사"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T11-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "일반 파일과 숨김 파일의 모드"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T11-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "vault 한 행의 권한"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T11-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대상별 권한"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T11-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대상별 권한"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T11-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대상별 권한"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T11-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대상별 권한"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T11-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "modes.txt 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T11-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "그 외 파일·폴더와 속성 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T11-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대상별 권한"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T12-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "원본과 같은 권한",
+      "원본 수정 시각 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T12-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "원본과 같은 권한",
+      "원본 수정 시각 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T12-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "원본과 같은 권한",
+      "원본 수정 시각 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T12-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복사 경로와 내용",
+      "원본과 같은 권한",
+      "원본 수정 시각 보존",
+      "그 외 파일·폴더와 속성 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T12-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "build/private 폴더 모드"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T12-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "그 외 파일·폴더와 속성 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T12-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "그 외 파일·폴더와 속성 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T12-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "그 외 파일·폴더와 속성 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T12-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 디렉터리와 빈 파일"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T13-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "files.txt 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T13-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "queue 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T13-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "hits 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T13-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "pending 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T13-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "batch 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T13-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "전후 한 줄과 일치 행"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T13-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대상별 권한"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T13-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "incident 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T13-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "count 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T14-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "slice 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T14-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "세 곳의 환경명 변경"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T14-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "public.csv 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T14-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "rank 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T14-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "통합 비교와 변경 방향"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T14-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "값 없는 요약 비교"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T14-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "labels 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T14-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "모든 이름의 횟수",
+      "반복 이름만"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T14-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "기존 기록과 새 경고"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T15-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "unlink 실행",
+      "지정한 경로만 제거"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T15-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "unlink 실행",
+      "지정한 경로만 제거"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T15-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "심볼릭 링크와 상대 대상"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T15-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "심볼릭 링크와 상대 대상",
+      "그 외 파일·폴더와 속성 보존",
+      "전환 결과 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T15-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "지정한 경로만 제거"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T15-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 경로를 한 번에 정상 처리"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T15-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "unlink 실행",
+      "지정한 경로만 제거"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T15-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "연결 수 조회 후 원래 이름 제거"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T15-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "지정한 경로만 제거"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T16-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "whoami 조회",
+      "groups 조회"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T16-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "소유자와 그룹"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T16-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "종류와 여유량"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T16-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 경로의 합계"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T16-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "large 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T16-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "갱신과 오래된 빈 파일 목록"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T16-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "소유자와 그룹"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T16-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "오래된 순"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T16-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대상별 권한",
+      "그 외 파일·폴더와 속성 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T17-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "gzip 아카이브의 경로와 본문"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T17-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "gzip 아카이브의 경로와 본문"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T17-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "그 외 파일·폴더와 속성 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T17-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "압축본 해제 스트림 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T17-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 경로의 실제 체크섬"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T17-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "목록 기반으로 두 항목 OK"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T17-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "그 외 파일·폴더와 속성 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T17-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "원문 복원과 동일성 검사"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T17-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "오류 검출 후 정상 재검사"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T18-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "top 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T18-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "worker 두 개와 인수"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T18-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "비활성 상태와 PID"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T18-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "교대 후 메일 오류 두 건"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T18-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "메모리와 사용 가능량"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T18-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "memory 저장"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T18-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "queue-b 정상 종료"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T18-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "원인 확인과 복구 후 조회",
+      "설정과 실행 상태"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T18-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "추적한 두 사건",
+      "중단 후 셸 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T19-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "이웃 폴더 확인과 복귀"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T19-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "parts 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T19-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "지속적인 ZONE과 조회"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T19-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "시험 후 기본값 재확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T19-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "tools 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T19-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최근 세 항목"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T19-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "고유한 700 폴더와 사본"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T19-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "resolved 내용",
+      "우선순위와 MODE 제거"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T19-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대체 경로와 번호가 있는 검색 결과"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T20-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "amounts 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T20-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "failed 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T20-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "normalized 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T20-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "endpoints 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T20-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "이름 출력"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T20-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "ready 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T20-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "by-service 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T20-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "누락 이름"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T20-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "ports 내용",
+      "HTTP 오류 감지와 재시도"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T21-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "Vim 저장과 종료",
+      "수정한 행과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T21-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "Vim 저장과 종료",
+      "수정한 행과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T21-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "Vim 저장과 종료",
+      "수정한 행과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T21-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "Vim 저장과 종료",
+      "수정한 행과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T21-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "Vim 저장과 종료",
+      "수정한 행과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T21-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "Vim 저장과 종료",
+      "수정한 행과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T21-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "Vim 저장과 종료",
+      "수정한 행과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T21-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "Vim 저장과 종료",
+      "수정한 행과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "T21-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "Vim 저장과 종료",
+      "수정한 행과 순서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G01-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "/lab 저장소 생성"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G01-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "작업 트리 내용 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G01-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인덱스의 경로와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G01-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인덱스의 경로와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G01-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "첫 커밋의 내용",
+      "인덱스의 경로와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G01-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "첫 커밋의 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G01-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "지정 저장소 한 곳",
+      "저장소 루트 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G01-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인덱스의 경로와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G01-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "첫 커밋의 내용",
+      "인덱스의 경로와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G02-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "준비된 차이"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G02-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "준비된 차이",
+      "미준비 차이"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G02-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "작업 트리 내용 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G02-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "작업 트리 내용 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G02-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "notes.txt는 커밋에서 제외"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G02-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "LICENSE 준비 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G02-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "준비된 차이"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G02-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인덱스의 경로와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G02-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "README.md 배포 준비"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G03-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최초 유입 지점 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G03-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최초 유입 지점 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G03-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "비교 구간 1 → 3"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G03-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "비교 구간 1 → 2",
+      "비교 구간 2 → 3"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G03-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복원한 경로와 내용",
+      "인덱스와 memo 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G03-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복원한 경로와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G03-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "문제 커밋 이력 조사",
+      "최초 유입 지점 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G03-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "비교 구간 1 → 3"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G03-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복원한 경로와 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G04-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "feature 위치와 전환"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G04-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "feature 위치와 전환",
+      "최종 커밋 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G04-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "feature에 새 커밋",
+      "main 기존 위치 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G04-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "main 기존 위치 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G04-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "red 이력 통합",
+      "main 결과"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G04-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "red 이력 통합",
+      "blue 이력 통합",
+      "main 결과",
+      "원래 main과 기능 브랜치 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G04-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "작업 트리 내용 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G04-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G04-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "main 결과"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G05-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복제 위치·브랜치·내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G05-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복제 위치·브랜치·내용",
+      "원격 정보 조회"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G05-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최신 추적 참조",
+      "두 이력 비교"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G05-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 이력 비교",
+      "HEAD와 브랜치 유지",
+      "작업 트리 내용 보존",
+      "인덱스 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G05-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "내 작업 포함",
+      "공유 이력과 두 파일 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G05-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "내 작업 포함",
+      "거절 후 재시도",
+      "공유 이력과 두 파일 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G05-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복제 위치·브랜치·내용",
+      "원격 정보 조회"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G05-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "고유 커밋 ca10003"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G05-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "동료 커밋 포함",
+      "공유 이력과 두 파일 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G06-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "config ours",
+      "config theirs"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G06-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "config theirs"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G06-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "병합 중단",
+      "원래 인덱스 복구"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G06-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "병합 중단",
+      "원래 인덱스 복구",
+      "시작 전 파일 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G06-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용",
+      "무관한 파일과 병합 결과 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G06-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용",
+      "무관한 파일과 병합 결과 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G06-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "code ours",
+      "code theirs",
+      "자동 병합 근거"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G06-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "시작 전 파일 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G06-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용",
+      "무관한 파일과 병합 결과 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G07-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "직전 커밋 교체"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G07-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용",
+      "준비된 다른 작업 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G07-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대화형 이력 구성"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G07-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대화형 이력 구성"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G07-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용",
+      "선별 순서와 완료"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G07-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용",
+      "선별 순서와 완료"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G07-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G07-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "대화형 이력 구성"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G07-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G08-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "feature 작업 복구"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G08-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "feature 작업 복구",
+      "다른 항목과 이력 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G08-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "이동 기록과 복구 끝점"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G08-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "이동 기록과 복구 끝점",
+      "현재 브랜치·인덱스 유지",
+      "작업 트리 내용 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G08-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "공개 이력 뒤의 새 커밋"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G08-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G08-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인덱스 경계"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G08-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "이동 기록과 복구 끝점"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G08-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "최종 커밋 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G09-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "탐색 결과",
+      "실제 검사 판정"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G09-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "탐색 결과"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G09-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "별도 트리와 유지보수 커밋",
+      "작업 트리 내용 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G09-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "작업 트리 내용 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G09-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "stable 버전별 변경",
+      "커밋 검사 ca10001"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G09-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "lts 버전별 변경",
+      "lts 기존 위치 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G09-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "브랜치 이력과 복귀"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G09-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "별도 트리와 유지보수 커밋",
+      "커밋 검사 undefined"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G09-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "stable 버전별 변경",
+      "커밋 검사 ca10004"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G10-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "고유 변경 보고서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G10-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "고유 변경 보고서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G10-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "커밋 검사 ca10004"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G10-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "커밋 검사 ca10004"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G10-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "개인 변경 미커밋 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G10-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복구·검사 후 태그"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G10-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "고유 변경 보고서"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G10-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "통합 결과 반영",
+      "커밋 검사 ca10004",
+      "사고 재현"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G10-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "복구·검사 후 태그"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G11-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "브랜치와 세 가지 변경 상태"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G11-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "준비된 세 경로와 변경 유형"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G11-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인덱스 대상과 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G11-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인덱스 대상과 내용"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G11-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "app 최근 이력 두 건"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G11-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "도입과 제거의 패치"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G11-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "준비된 경로만",
+      "미준비 경로만"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G11-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "커밋·인덱스의 세 가지 변경"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G11-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "분기, 부모와 참조 이름"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G12-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "추적 제외와 예외"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G12-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "추적 제외와 예외"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G12-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "추적 경로 두 개"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G12-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "커밋 후보만 조회"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G12-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "예상 삭제 목록만 확인"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G12-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "정확한 범위 미리보기와 적용",
+      "나머지 작업 파일 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G12-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 경로의 제외 근거"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G12-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "작업 트리 내용 보존"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G12-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "정확한 범위 미리보기와 적용",
+      "나머지 작업 파일 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G13-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "임시 보관 범위와 이름",
+      "남아 있는 파일과 인덱스"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G13-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "임시 보관 범위와 이름",
+      "남아 있는 파일과 인덱스"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G13-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "변경을 준비 상태로 유지"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G13-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "변경을 준비 해제"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G13-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "원격 추적 참조 정리"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G13-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "빠른 전진과 파일 반영"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G13-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "수정·메모·준비 상태 복구"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G13-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "두 위치의 app 복원"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G13-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "병합 여부 조회와 정리"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G14-1",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "추적 경로와 줄 번호"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G14-1a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "소스 경로 두 개"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G14-2",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "세 줄의 변경 출처"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G14-2a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "포트 한 줄의 출처"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G14-3",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "커밋 예정 통계"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G14-3a",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "준비 통계"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G14-1b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "인덱스에만 남은 표식"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G14-2b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "zone=us의 출처"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  },
+  {
+    "id": "G14-3b",
+    "initial": false,
+    "wrong": false,
+    "rejected": [
+      "작성자와 메시지 교집합"
+    ],
+    "pass": true,
+    "reset": false,
+    "replay": true
+  }
+]

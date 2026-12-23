@@ -1,0 +1,24 @@
+{
+  "channel": "chrome",
+  "version": "160.0.8195.19",
+  "resumed": [
+    "S08-2",
+    "D15-3b",
+    "N18-2b",
+    "T25-1b",
+    "N20-2b",
+    "Q34-1b",
+    "Q40-3b",
+    "Q24-3b"
+  ],
+  "external": [],
+  "failures": [],
+  "artifact": "5c87c2c1d1891a0971a6712bb1387d8dc239815da8a99e994296c1fe63b7ac80",
+  "scope": [
+    "six topic searches",
+    "eight interrupted tasks including draft and hint",
+    "SFTP, detached Compose volume, partial proxy recovery, test file, lost response, read-only snapshot, transfer and row lock contention",
+    "alternate SQL, schema and HTML as text",
+    "375px document width"
+  ]
+}

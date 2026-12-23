@@ -1,0 +1,46 @@
+{
+  "archive": "dist/RTFM-101-1242.zip",
+  "sha256": "5720630F4BACDB4E4B1ABFD911FFD49FA8836229196E8C668AB009B31EB93BB2",
+  "entries": [
+    {
+      "name": "index.html",
+      "bytes": 935,
+      "sha256": "230C02A360418EDFCD2425D59E0FE225082743501D35F1796C7E6D9AFA57AA2F"
+    },
+    {
+      "name": "app.js",
+      "bytes": 7359242,
+      "sha256": "5C87C2C1D1891A0971A6712BB1387D8DC239815DA8A99E994296C1FE63B7AC80"
+    },
+    {
+      "name": "style.css",
+      "bytes": 16001,
+      "sha256": "56B254238D4E2B06AF0F6E5179A62AABAD6FE257533A64D9696D5F01C5503EF3"
+    },
+    {
+      "name": "mono.woff2",
+      "bytes": 40404,
+      "sha256": "18BE452724BFDC236C074CA94A249A7F41A86752C7D04AB258CE9ED5651F6A7E"
+    },
+    {
+      "name": "sans.woff2",
+      "bytes": 2057688,
+      "sha256": "9599F12FD42FC0BCE1CD50B47A0C022E108D7AA64DD0D1BB0ED44F3282D900B4"
+    },
+    {
+      "name": "jetbrains-mono-LICENSE.txt",
+      "bytes": 4524,
+      "sha256": "403581B69DAC5CFF4079205E01C6B467E56AF449ECBD7247693DDB1BAAFA005B"
+    },
+    {
+      "name": "just-bash-LICENSE.txt",
+      "bytes": 10931,
+      "sha256": "014BB31E83D5C2E76AEA1CC6E82217346AB41362F32CB355AD0F5C10AA0AEAFF"
+    },
+    {
+      "name": "pretendard-LICENSE.txt",
+      "bytes": 4419,
+      "sha256": "B04538C9ABEC39A3DB75108CF0AF0FD9C77032FE8AA2CF38345B4D250E98E38E"
+    }
+  ]
+}

@@ -1,0 +1,838 @@
+{
+  "code": "T",
+  "levels": {
+    "T": 28,
+    "G": 14,
+    "S": 16,
+    "D": 20,
+    "N": 18,
+    "Q": 40
+  },
+  "engineTotal": 1224,
+  "browser": {
+    "code": "T",
+    "first": 23,
+    "version": "160.0.8195.19",
+    "artifact": "88b2e29e5ff3a66a64234f85cf3e391ef7ace1e6b278af6dab4ab933347bd0f7",
+    "total": 1224,
+    "initialRejected": 54,
+    "wrongRejected": 54,
+    "passed": 54,
+    "levelReloads": 6,
+    "errors": [],
+    "ids": [
+      "T23-1",
+      "T23-1a",
+      "T23-2",
+      "T23-2a",
+      "T23-3",
+      "T23-3a",
+      "T23-1b",
+      "T23-2b",
+      "T23-3b",
+      "T24-1",
+      "T24-1a",
+      "T24-2",
+      "T24-2a",
+      "T24-3",
+      "T24-3a",
+      "T24-1b",
+      "T24-2b",
+      "T24-3b",
+      "T25-1",
+      "T25-1a",
+      "T25-2",
+      "T25-2a",
+      "T25-3",
+      "T25-3a",
+      "T25-1b",
+      "T25-2b",
+      "T25-3b",
+      "T26-1",
+      "T26-1a",
+      "T26-2",
+      "T26-2a",
+      "T26-3",
+      "T26-3a",
+      "T26-1b",
+      "T26-2b",
+      "T26-3b",
+      "T27-1",
+      "T27-1a",
+      "T27-2",
+      "T27-2a",
+      "T27-3",
+      "T27-3a",
+      "T27-1b",
+      "T27-2b",
+      "T27-3b",
+      "T28-1",
+      "T28-1a",
+      "T28-2",
+      "T28-2a",
+      "T28-3",
+      "T28-3a",
+      "T28-1b",
+      "T28-2b",
+      "T28-3b"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "T23-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "양수 선별",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "T23-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "0과 음수 분리",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "T23-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "개수와 합",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "T23-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "최솟값과 최댓값",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "T23-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "잘못된 줄 번호",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "T23-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "유효한 자료만 합산",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "T23-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "분기별 라벨",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "T23-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "최대 위치",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "T23-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "첫 오류에서 중지",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "T24-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "처음 등장한 키",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "T24-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "누적 사전",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "T24-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "작업 취소 스택",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "T24-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "도착 순서 큐",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "T24-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "수치 역순",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "T24-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "그룹별 최대",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "T24-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중복 키 통계",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "T24-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "최대 적체와 빈 요청",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "T24-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "합계 상위 두 그룹",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "T25-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "결함 1 검출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이상 조건",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "T25-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "결함 1 검출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "미만 조건",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "T25-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "결함 1 검출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "빈 문자열 확인",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "T25-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "결함 1 검출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "대소문자 검사",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "T25-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "결함 1 검출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "부호와 합",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "T25-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "결함 1 검출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "뺄셈 방향",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "T25-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "결함 1 검출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "절댓값 경계",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "T25-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "결함 1 검출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 인자만 허용",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "T25-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "결함 1 검출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "나머지 연산",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "T26-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "하한 포함",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "T26-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "구간 양끝",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "T26-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "합계가 덮어써진 경우",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "T26-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "키별 마지막 값",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "T26-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "오류 감지",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "T26-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "경고 수 반환",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "T26-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "첫 행 포함",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "T26-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연속 구간 합계",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "T26-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "가장 높은 심각도",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "T27-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "요청별 비용",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "T27-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실패 요청만",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "T27-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "오류율 산출",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "T27-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "지연과 오류 분리",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "T27-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "공유용 로그",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "T27-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "메일 주소 가리기",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "T27-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "가장 느린 요청",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "T27-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "경보 종료 코드",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "T27-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "통계로 대체",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "T28-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "단일 검사 통과",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "T28-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 필수 단계 확인",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "T28-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다음 번호 모으기",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "T28-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "처리 건수 확인",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "T28-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "정렬된 고유 키",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "T28-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "최신 값만 발행",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "T28-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재시도 결과 반영",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "T28-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다음 묶음 제한",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "T28-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공개 입력 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "합계 보고서 교체",
+      "grade": "고급",
+      "kind": "응용"
+    }
+  ]
+}

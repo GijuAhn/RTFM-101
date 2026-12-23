@@ -1,0 +1,47 @@
+{
+  "archive": "dist/RTFM-101-225.zip",
+  "sha256": "0D0CE142CAE3DEA9980610DE02C772DA2971B20EC20A6E559BC804DBD3132033",
+  "previousArchiveSha256": "848EE52E1CAAFE9DD06C24AF7C70BAD94E73D865B83AFE8ED31E141A38F4009B",
+  "entries": [
+    {
+      "name": "app.js",
+      "bytes": 2029992,
+      "sha256": "2C0645CB2C3AF85D45DDF142FD4A30A32ABE3982F49DE843CB574804A711D98B"
+    },
+    {
+      "name": "index.html",
+      "bytes": 935,
+      "sha256": "230C02A360418EDFCD2425D59E0FE225082743501D35F1796C7E6D9AFA57AA2F"
+    },
+    {
+      "name": "jetbrains-mono-LICENSE.txt",
+      "bytes": 4524,
+      "sha256": "403581B69DAC5CFF4079205E01C6B467E56AF449ECBD7247693DDB1BAAFA005B"
+    },
+    {
+      "name": "just-bash-LICENSE.txt",
+      "bytes": 10931,
+      "sha256": "014BB31E83D5C2E76AEA1CC6E82217346AB41362F32CB355AD0F5C10AA0AEAFF"
+    },
+    {
+      "name": "mono.woff2",
+      "bytes": 40404,
+      "sha256": "18BE452724BFDC236C074CA94A249A7F41A86752C7D04AB258CE9ED5651F6A7E"
+    },
+    {
+      "name": "pretendard-LICENSE.txt",
+      "bytes": 4419,
+      "sha256": "B04538C9ABEC39A3DB75108CF0AF0FD9C77032FE8AA2CF38345B4D250E98E38E"
+    },
+    {
+      "name": "sans.woff2",
+      "bytes": 2057688,
+      "sha256": "9599F12FD42FC0BCE1CD50B47A0C022E108D7AA64DD0D1BB0ED44F3282D900B4"
+    },
+    {
+      "name": "style.css",
+      "bytes": 13459,
+      "sha256": "EED68B20798F88F933E90856ABF916412C7A83AFB2A45752DA216537AC7A6E25"
+    }
+  ]
+}

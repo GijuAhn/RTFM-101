@@ -1,0 +1,12 @@
+{
+  "version": "160.0.8195.19",
+  "before": "783b9860193957f6885ca02099e674d13dae7a3538dd528b58ffa6120604a7a8",
+  "artifact": "5c87c2c1d1891a0971a6712bb1387d8dc239815da8a99e994296c1fe63b7ac80",
+  "results": [
+    "1026 → 1242 at same origin",
+    "restored T01-1 and G01-1 completion",
+    "restored T02-1 file, draft, hint and last exercise",
+    "added T15-1a and reloaded",
+    "old SQL completion, draft and hint preserved separately, Oracle completion verified"
+  ]
+}

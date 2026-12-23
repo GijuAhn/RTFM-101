@@ -1,0 +1,16 @@
+{
+  "browser": "160.0.8195.19",
+  "artifact": "2c0645cb2c3af85d45ddf142fd4a30a32abe3982f49de843cb574804a711d98b",
+  "results": [
+    "25 level lists, keyboard start and exit",
+    "option search, cp -r rejection, cp -pr pass and tree metadata reload",
+    "chmod x vs X, manual repair, umask after reload",
+    "history, editing, unknown commands, virtual paths, offline and inert markup",
+    "interrupt, timeout, output cap, retry, reset while executing",
+    "task, suffix and topic isolation",
+    "Vim buffer and mode restore, shared file",
+    "reload during modify/delete conflict",
+    "last exercise restore and 375px guidance toggle with draft/output",
+    "direct file open, no remote requests or script errors"
+  ]
+}

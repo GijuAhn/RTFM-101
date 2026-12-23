@@ -1,0 +1,2726 @@
+{
+  "code": "D",
+  "levels": {
+    "T": 22,
+    "G": 14,
+    "S": 16,
+    "D": 20
+  },
+  "engineTotal": 648,
+  "browser": {
+    "code": "D",
+    "version": "160.0.8195.19",
+    "artifact": "1e5f0f686d8a6d3468dd7ba01d82f385060792ccce2b89ad146897414e2f92fc",
+    "total": 648,
+    "initialRejected": 180,
+    "wrongRejected": 180,
+    "passed": 180,
+    "levelReloads": 20,
+    "errors": [],
+    "ids": [
+      "D01-1",
+      "D01-1a",
+      "D01-2",
+      "D01-2a",
+      "D01-3",
+      "D01-3a",
+      "D01-1b",
+      "D01-2b",
+      "D01-3b",
+      "D02-1",
+      "D02-1a",
+      "D02-2",
+      "D02-2a",
+      "D02-3",
+      "D02-3a",
+      "D02-1b",
+      "D02-2b",
+      "D02-3b",
+      "D03-1",
+      "D03-1a",
+      "D03-2",
+      "D03-2a",
+      "D03-3",
+      "D03-3a",
+      "D03-1b",
+      "D03-2b",
+      "D03-3b",
+      "D04-1",
+      "D04-1a",
+      "D04-2",
+      "D04-2a",
+      "D04-3",
+      "D04-3a",
+      "D04-1b",
+      "D04-2b",
+      "D04-3b",
+      "D05-1",
+      "D05-1a",
+      "D05-2",
+      "D05-2a",
+      "D05-3",
+      "D05-3a",
+      "D05-1b",
+      "D05-2b",
+      "D05-3b",
+      "D06-1",
+      "D06-1a",
+      "D06-2",
+      "D06-2a",
+      "D06-3",
+      "D06-3a",
+      "D06-1b",
+      "D06-2b",
+      "D06-3b",
+      "D07-1",
+      "D07-1a",
+      "D07-2",
+      "D07-2a",
+      "D07-3",
+      "D07-3a",
+      "D07-1b",
+      "D07-2b",
+      "D07-3b",
+      "D08-1",
+      "D08-1a",
+      "D08-2",
+      "D08-2a",
+      "D08-3",
+      "D08-3a",
+      "D08-1b",
+      "D08-2b",
+      "D08-3b",
+      "D09-1",
+      "D09-1a",
+      "D09-2",
+      "D09-2a",
+      "D09-3",
+      "D09-3a",
+      "D09-1b",
+      "D09-2b",
+      "D09-3b",
+      "D10-1",
+      "D10-1a",
+      "D10-2",
+      "D10-2a",
+      "D10-3",
+      "D10-3a",
+      "D10-1b",
+      "D10-2b",
+      "D10-3b",
+      "D11-1",
+      "D11-1a",
+      "D11-2",
+      "D11-2a",
+      "D11-3",
+      "D11-3a",
+      "D11-1b",
+      "D11-2b",
+      "D11-3b",
+      "D12-1",
+      "D12-1a",
+      "D12-2",
+      "D12-2a",
+      "D12-3",
+      "D12-3a",
+      "D12-1b",
+      "D12-2b",
+      "D12-3b",
+      "D13-1",
+      "D13-1a",
+      "D13-2",
+      "D13-2a",
+      "D13-3",
+      "D13-3a",
+      "D13-1b",
+      "D13-2b",
+      "D13-3b",
+      "D14-1",
+      "D14-1a",
+      "D14-2",
+      "D14-2a",
+      "D14-3",
+      "D14-3a",
+      "D14-1b",
+      "D14-2b",
+      "D14-3b",
+      "D15-1",
+      "D15-1a",
+      "D15-2",
+      "D15-2a",
+      "D15-3",
+      "D15-3a",
+      "D15-1b",
+      "D15-2b",
+      "D15-3b",
+      "D16-1",
+      "D16-1a",
+      "D16-2",
+      "D16-2a",
+      "D16-3",
+      "D16-3a",
+      "D16-1b",
+      "D16-2b",
+      "D16-3b",
+      "D17-1",
+      "D17-1a",
+      "D17-2",
+      "D17-2a",
+      "D17-3",
+      "D17-3a",
+      "D17-1b",
+      "D17-2b",
+      "D17-3b",
+      "D18-1",
+      "D18-1a",
+      "D18-2",
+      "D18-2a",
+      "D18-3",
+      "D18-3a",
+      "D18-1b",
+      "D18-2b",
+      "D18-3b",
+      "D19-1",
+      "D19-1a",
+      "D19-2",
+      "D19-2a",
+      "D19-3",
+      "D19-3a",
+      "D19-1b",
+      "D19-2b",
+      "D19-3b",
+      "D20-1",
+      "D20-1a",
+      "D20-2",
+      "D20-2a",
+      "D20-3",
+      "D20-3a",
+      "D20-1b",
+      "D20-2b",
+      "D20-3b"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "D01-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "로컬 이미지 조사"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "로컬 이미지 조사",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "D01-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "저장소 한정"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "저장소 한정",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "D01-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "웹 서버 시작"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "웹 서버 시작",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "D01-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "서로 다른 인스턴스"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "서로 다른 인스턴스",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "D01-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "이미지 상세"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이미지 상세",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "D01-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "인스턴스 상세"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "인스턴스 상세",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "D01-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "태그 식별자 기록"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "태그 식별자 기록",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "D01-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "두 서비스 구분"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 서비스 구분",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "D01-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "컨테이너만 제거"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "컨테이너만 제거",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "D02-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "명시한 버전"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "명시한 버전",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "D02-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "버전 공존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "버전 공존",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "D02-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "짧은 작업"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "짧은 작업",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "D02-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "이미지 파일 확인"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이미지 파일 확인",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "D02-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "로컬 별칭"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "로컬 별칭",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "D02-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "태그 교체"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "태그 교체",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "D02-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "필요한 이미지만 준비"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "필요한 이미지만 준비",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "D02-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "버전 증거 수집"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "버전 증거 수집",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "D02-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 버전 고정"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 버전 고정",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "D03-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 목록"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 목록",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "D03-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "정지 항목 확인"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "정지 항목 확인",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "D03-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "서비스 중지"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "서비스 중지",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "D03-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "동일 인스턴스 시작"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "동일 인스턴스 시작",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "D03-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "종료 항목 삭제"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "종료 항목 삭제",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "D03-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "정상 종료 후 삭제"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "정상 종료 후 삭제",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "D03-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "정지 ID만 수집"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "정지 ID만 수집",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "D03-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "선별 재시작",
+        "기존 보호 서비스 유지"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "선별 재시작",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "D03-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "정지 항목 일괄 정리"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "정지 항목 일괄 정리",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "D04-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "분리 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "분리 실행",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D04-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "이름 충돌 해결"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이름 충돌 해결",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D04-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "셸 진입"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "셸 진입",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D04-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "셸 안의 위치"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "셸 안의 위치",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D04-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "완료 즉시 정리"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "완료 즉시 정리",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D04-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "대화형 임시 작업"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "대화형 임시 작업",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D04-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 ID 보관"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 ID 보관",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D04-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "셸 작업 종료"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "셸 작업 종료",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D04-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기록만 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기록만 보존",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D05-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "웹 포트 공개"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "웹 포트 공개",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D05-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "루프백 바인딩"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "루프백 바인딩",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D05-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "매핑 조사"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "매핑 조사",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D05-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "게시 기록 보관"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "게시 기록 보관",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D05-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "웹 응답 확인"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "웹 응답 확인",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D05-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "잘못된 내부 포트"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "잘못된 내부 포트",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D05-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "점유 충돌 피하기"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "점유 충돌 피하기",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D05-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "쌍방 비교"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "쌍방 비교",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D05-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "두 서비스 게시"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 서비스 게시",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D06-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "전체 로그"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 로그",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D06-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "마지막 두 행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "마지막 두 행",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D06-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "버전 읽기"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "버전 읽기",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D06-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "위치 지정"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "위치 지정",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D06-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "상태 한 필드"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상태 한 필드",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D06-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "이미지 이름만"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이미지 이름만",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D06-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "오류만 저장"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "오류만 저장",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D06-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 셸만 종료"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 셸만 종료",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D06-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기동 전후 상태"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기동 전후 상태",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D07-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "직접 주입 · 기본값"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "직접 주입 · 기본값",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D07-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "직접 주입 · 설정 조합"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "직접 주입 · 설정 조합",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D07-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "파일 적용 · 기본값"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "파일 적용 · 기본값",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D07-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "파일 적용 · 설정 조합"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "파일 적용 · 설정 조합",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D07-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 중 검증 · 기본값"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 중 검증 · 기본값",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D07-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 중 검증 · 설정 조합"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 중 검증 · 설정 조합",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D07-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "직접 주입 · 검사 기록"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "직접 주입 · 검사 기록",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D07-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "파일 적용 · 검사 기록"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "파일 적용 · 검사 기록",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D07-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 중 검증 · 검사 기록"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 중 검증 · 검사 기록",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D08-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "버전 추출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "버전 추출",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D08-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "중지 후 보관"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중지 후 보관",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D08-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "단일 복사"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "단일 복사",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D08-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "복사 확인"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "복사 확인",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D08-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "재시작 유지"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재시작 유지",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "D08-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "컨테이너 간 전달"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "컨테이너 간 전달",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "D08-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "삭제 전 사본"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "삭제 전 사본",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D08-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "두 사본 분리"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 사본 분리",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D08-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "백업과 재생성"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "백업과 재생성",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "D09-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "이름 있는 볼륨"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이름 있는 볼륨",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D09-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "연결 관계 확인"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연결 관계 확인",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D09-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "볼륨에 기록"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "볼륨에 기록",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D09-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "복원 검증"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "복원 검증",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D09-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "웹 문서 준비"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "웹 문서 준비",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D09-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "쓰기 결과 반영"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "쓰기 결과 반영",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D09-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "데이터 남기기"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "데이터 남기기",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D09-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "읽기 전용 공유"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "읽기 전용 공유",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D09-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "원본 보호 검증"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "원본 보호 검증",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D10-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "네트워크 만들기"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "네트워크 만들기",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D10-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "서비스 연결"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "서비스 연결",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D10-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "공유망 연결"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "공유망 연결",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D10-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기존 연결 유지"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기존 연결 유지",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D10-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "내부 API 요청"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "내부 API 요청",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D10-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "호스트와 내부 비교"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "호스트와 내부 비교",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D10-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "연결 해제 후 제거"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연결 해제 후 제거",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D10-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "불필요한 연결 해제"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "불필요한 연결 해제",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D10-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "외부 노출 줄이기"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "외부 노출 줄이기",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D11-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기본 빌드"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기본 빌드",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D11-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기반 이미지 수정"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기반 이미지 수정",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D11-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "빌드 시점 본문"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "빌드 시점 본문",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D11-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "복사 원본 교체"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "복사 원본 교체",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D11-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "다른 빌드 파일"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다른 빌드 파일",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D11-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "제외 규칙"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "제외 규칙",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D11-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "직접 작성"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "직접 작성",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D11-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "두 파일 포함"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 파일 포함",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D11-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "잘못된 제외 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "잘못된 제외 복구",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D12-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "캐시 재사용"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "캐시 재사용",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D12-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "전체 재빌드"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 재빌드",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D12-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "빌드 이력 조회"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "빌드 이력 조회",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D12-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기본 작업 위치"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기본 작업 위치",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D12-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "백업 태그"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "백업 태그",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D12-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "새 버전 병행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "새 버전 병행",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D12-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "부분 무효화"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "부분 무효화",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D12-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "이력 파일 보관"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이력 파일 보관",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D12-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "동일 태그 갱신"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "동일 태그 갱신",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D13-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "작업 위치 · 기본 동작"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "작업 위치 · 기본 동작",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D13-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "작업 위치 · 한 번만 변경"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "작업 위치 · 한 번만 변경",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D13-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기본 명령 · 기본 동작"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기본 명령 · 기본 동작",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D13-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기본 명령 · 한 번만 변경"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기본 명령 · 한 번만 변경",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D13-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 진입점 · 기본 동작"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 진입점 · 기본 동작",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D13-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 진입점 · 한 번만 변경"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 진입점 · 한 번만 변경",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D13-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "작업 위치 · 정의 갱신"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "작업 위치 · 정의 갱신",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D13-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기본 명령 · 정의 갱신"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기본 명령 · 정의 갱신",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D13-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실행 진입점 · 정의 갱신"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실행 진입점 · 정의 갱신",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D14-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "구성 읽기"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "구성 읽기",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D14-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "목록 추출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "목록 추출",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D14-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "DB만 기동"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "DB만 기동",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D14-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "의존성 포함"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "의존성 포함",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D14-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "일시 정지"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "일시 정지",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D14-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "재시작"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재시작",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D14-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "대상 선별"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "대상 선별",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D14-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "단독 점검"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "단독 점검",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D14-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "정리 범위"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "정리 범위",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D15-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "DB 이름 해석"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "DB 이름 해석",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D15-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "캐시 설정 확인"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "캐시 설정 확인",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D15-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "DB 주소 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "DB 주소 복구",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D15-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "캐시 주소 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "캐시 주소 복구",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D15-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "다시 연결"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다시 연결",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D15-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "강제 재생성"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "강제 재생성",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D15-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "연결 증거"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연결 증거",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D15-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "포트 충돌 해소"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "포트 충돌 해소",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D15-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "전체 재기동"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 재기동",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D16-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "보존 태그"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "보존 태그",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D16-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "두 버전 준비"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 버전 준비",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D16-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "업로드"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "업로드",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D16-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "로컬 정리"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "로컬 정리",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D16-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "새 후보 보관"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "새 후보 보관",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "D16-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "병행 보관"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "병행 보관",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "D16-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "별칭 이동"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "별칭 이동",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D16-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "다운로드 재검증"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다운로드 재검증",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D16-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "새 후보 실행"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "새 후보 실행",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "D17-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "중간 단계"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중간 단계",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D17-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "최종 단계"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "최종 단계",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D17-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "별칭 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "별칭 복구",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D17-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "원본 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "원본 복구",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D17-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기반 교체"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기반 교체",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D17-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "산출물만 전달"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "산출물만 전달",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D17-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "두 단계 비교"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 단계 비교",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D17-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "최종 경로 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "최종 경로 복구",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D17-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "신규 산출물 검증"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "신규 산출물 검증",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D18-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "성공 검사"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "성공 검사",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D18-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실패 검사"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실패 검사",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D18-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "오판 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "오판 복구",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D18-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "검사 경로 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "검사 경로 복구",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D18-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "준비 후 기동"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "준비 후 기동",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D18-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기동 차단 확인"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기동 차단 확인",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D18-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "파일 기반 검사"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "파일 기반 검사",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D18-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "근거 남기기"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "근거 남기기",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D18-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "검사 수정 후 기동"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "검사 수정 후 기동",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D19-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "실패 로그 조사"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실패 로그 조사",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D19-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "오류 보관"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "오류 보관",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D19-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "기존 볼륨 확인"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기존 볼륨 확인",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D19-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "잘못된 마운트 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "잘못된 마운트 복구",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D19-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "DB 중단"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "DB 중단",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D19-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "캐시 중단"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "캐시 중단",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D19-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "정상 버전 복원"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "정상 버전 복원",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D19-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "복구본 추출"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "복구본 추출",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D19-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "동시 중단"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "동시 중단",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D20-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "직접 전환"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "직접 전환",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D20-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "사전 확인"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "사전 확인",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D20-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "예비 배포"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "예비 배포",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D20-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "예비 정리"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "예비 정리",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D20-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "이전 버전 복귀"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이전 버전 복귀",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "D20-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "Compose 업데이트"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "Compose 업데이트",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "D20-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "전후 증거"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전후 증거",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D20-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "주 서비스 전환"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "주 서비스 전환",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "D20-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "장애 후 복구"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "장애 후 복구",
+      "grade": "고급",
+      "kind": "응용"
+    }
+  ]
+}

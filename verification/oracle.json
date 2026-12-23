@@ -1,0 +1,14 @@
+{
+  "model": "Oracle 19c teaching subset",
+  "scope": "offline, no Oracle server",
+  "exercises": 360,
+  "checks": [
+    "Oracle syntax and error boundaries",
+    "session visibility, locks, rollback and journal restore",
+    "read only snapshot with concurrent commit",
+    "statement failure, savepoint reuse, DDL auto commit",
+    "sequence, quote-safe binds and RETURNING INTO",
+    "PL/SQL, expected failures and financial controls",
+    "grading rejects comments and unrelated prior operations"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "browser": "160.0.8195.19",
+  "results": [
+    "20 level lists, keyboard start and exit",
+    "history, editing, unknown commands, virtual paths, offline and inert markup",
+    "interrupt, timeout, output cap, retry, reset while executing",
+    "task, suffix and topic isolation",
+    "Vim buffer and mode restore, shared file",
+    "reload during modify/delete conflict",
+    "last exercise restore and 375px guidance toggle with draft/output",
+    "direct file open, no remote requests or script errors"
+  ]
+}

@@ -1,0 +1,5480 @@
+{
+  "code": "Q",
+  "levels": {
+    "T": 22,
+    "G": 14,
+    "S": 16,
+    "D": 20,
+    "N": 18,
+    "Q": 40
+  },
+  "engineTotal": 1170,
+  "browser": {
+    "code": "Q",
+    "version": "160.0.8195.19",
+    "artifact": "8315f099132fb5af3203d0eea95b242d995c16ef1569420087b6fe0fd50657ee",
+    "total": 1170,
+    "initialRejected": 360,
+    "wrongRejected": 360,
+    "passed": 360,
+    "levelReloads": 40,
+    "errors": [],
+    "ids": [
+      "Q01-1",
+      "Q01-1a",
+      "Q01-2",
+      "Q01-2a",
+      "Q01-3",
+      "Q01-3a",
+      "Q01-1b",
+      "Q01-2b",
+      "Q01-3b",
+      "Q02-1",
+      "Q02-1a",
+      "Q02-2",
+      "Q02-2a",
+      "Q02-3",
+      "Q02-3a",
+      "Q02-1b",
+      "Q02-2b",
+      "Q02-3b",
+      "Q03-1",
+      "Q03-1a",
+      "Q03-2",
+      "Q03-2a",
+      "Q03-3",
+      "Q03-3a",
+      "Q03-1b",
+      "Q03-2b",
+      "Q03-3b",
+      "Q04-1",
+      "Q04-1a",
+      "Q04-2",
+      "Q04-2a",
+      "Q04-3",
+      "Q04-3a",
+      "Q04-1b",
+      "Q04-2b",
+      "Q04-3b",
+      "Q05-1",
+      "Q05-1a",
+      "Q05-2",
+      "Q05-2a",
+      "Q05-3",
+      "Q05-3a",
+      "Q05-1b",
+      "Q05-2b",
+      "Q05-3b",
+      "Q06-1",
+      "Q06-1a",
+      "Q06-2",
+      "Q06-2a",
+      "Q06-3",
+      "Q06-3a",
+      "Q06-1b",
+      "Q06-2b",
+      "Q06-3b",
+      "Q07-1",
+      "Q07-1a",
+      "Q07-2",
+      "Q07-2a",
+      "Q07-3",
+      "Q07-3a",
+      "Q07-1b",
+      "Q07-2b",
+      "Q07-3b",
+      "Q08-1",
+      "Q08-1a",
+      "Q08-2",
+      "Q08-2a",
+      "Q08-3",
+      "Q08-3a",
+      "Q08-1b",
+      "Q08-2b",
+      "Q08-3b",
+      "Q09-1",
+      "Q09-1a",
+      "Q09-2",
+      "Q09-2a",
+      "Q09-3",
+      "Q09-3a",
+      "Q09-1b",
+      "Q09-2b",
+      "Q09-3b",
+      "Q10-1",
+      "Q10-1a",
+      "Q10-2",
+      "Q10-2a",
+      "Q10-3",
+      "Q10-3a",
+      "Q10-1b",
+      "Q10-2b",
+      "Q10-3b",
+      "Q11-1",
+      "Q11-1a",
+      "Q11-2",
+      "Q11-2a",
+      "Q11-3",
+      "Q11-3a",
+      "Q11-1b",
+      "Q11-2b",
+      "Q11-3b",
+      "Q12-1",
+      "Q12-1a",
+      "Q12-2",
+      "Q12-2a",
+      "Q12-3",
+      "Q12-3a",
+      "Q12-1b",
+      "Q12-2b",
+      "Q12-3b",
+      "Q13-1",
+      "Q13-1a",
+      "Q13-2",
+      "Q13-2a",
+      "Q13-3",
+      "Q13-3a",
+      "Q13-1b",
+      "Q13-2b",
+      "Q13-3b",
+      "Q14-1",
+      "Q14-1a",
+      "Q14-2",
+      "Q14-2a",
+      "Q14-3",
+      "Q14-3a",
+      "Q14-1b",
+      "Q14-2b",
+      "Q14-3b",
+      "Q15-1",
+      "Q15-1a",
+      "Q15-2",
+      "Q15-2a",
+      "Q15-3",
+      "Q15-3a",
+      "Q15-1b",
+      "Q15-2b",
+      "Q15-3b",
+      "Q16-1",
+      "Q16-1a",
+      "Q16-2",
+      "Q16-2a",
+      "Q16-3",
+      "Q16-3a",
+      "Q16-1b",
+      "Q16-2b",
+      "Q16-3b",
+      "Q17-1",
+      "Q17-1a",
+      "Q17-2",
+      "Q17-2a",
+      "Q17-3",
+      "Q17-3a",
+      "Q17-1b",
+      "Q17-2b",
+      "Q17-3b",
+      "Q18-1",
+      "Q18-1a",
+      "Q18-2",
+      "Q18-2a",
+      "Q18-3",
+      "Q18-3a",
+      "Q18-1b",
+      "Q18-2b",
+      "Q18-3b",
+      "Q19-1",
+      "Q19-1a",
+      "Q19-2",
+      "Q19-2a",
+      "Q19-3",
+      "Q19-3a",
+      "Q19-1b",
+      "Q19-2b",
+      "Q19-3b",
+      "Q20-1",
+      "Q20-1a",
+      "Q20-2",
+      "Q20-2a",
+      "Q20-3",
+      "Q20-3a",
+      "Q20-1b",
+      "Q20-2b",
+      "Q20-3b",
+      "Q21-1",
+      "Q21-1a",
+      "Q21-2",
+      "Q21-2a",
+      "Q21-3",
+      "Q21-3a",
+      "Q21-1b",
+      "Q21-2b",
+      "Q21-3b",
+      "Q22-1",
+      "Q22-1a",
+      "Q22-2",
+      "Q22-2a",
+      "Q22-3",
+      "Q22-3a",
+      "Q22-1b",
+      "Q22-2b",
+      "Q22-3b",
+      "Q23-1",
+      "Q23-1a",
+      "Q23-2",
+      "Q23-2a",
+      "Q23-3",
+      "Q23-3a",
+      "Q23-1b",
+      "Q23-2b",
+      "Q23-3b",
+      "Q24-1",
+      "Q24-1a",
+      "Q24-2",
+      "Q24-2a",
+      "Q24-3",
+      "Q24-3a",
+      "Q24-1b",
+      "Q24-2b",
+      "Q24-3b",
+      "Q25-1",
+      "Q25-1a",
+      "Q25-2",
+      "Q25-2a",
+      "Q25-3",
+      "Q25-3a",
+      "Q25-1b",
+      "Q25-2b",
+      "Q25-3b",
+      "Q26-1",
+      "Q26-1a",
+      "Q26-2",
+      "Q26-2a",
+      "Q26-3",
+      "Q26-3a",
+      "Q26-1b",
+      "Q26-2b",
+      "Q26-3b",
+      "Q27-1",
+      "Q27-1a",
+      "Q27-2",
+      "Q27-2a",
+      "Q27-3",
+      "Q27-3a",
+      "Q27-1b",
+      "Q27-2b",
+      "Q27-3b",
+      "Q28-1",
+      "Q28-1a",
+      "Q28-2",
+      "Q28-2a",
+      "Q28-3",
+      "Q28-3a",
+      "Q28-1b",
+      "Q28-2b",
+      "Q28-3b",
+      "Q29-1",
+      "Q29-1a",
+      "Q29-2",
+      "Q29-2a",
+      "Q29-3",
+      "Q29-3a",
+      "Q29-1b",
+      "Q29-2b",
+      "Q29-3b",
+      "Q30-1",
+      "Q30-1a",
+      "Q30-2",
+      "Q30-2a",
+      "Q30-3",
+      "Q30-3a",
+      "Q30-1b",
+      "Q30-2b",
+      "Q30-3b",
+      "Q31-1",
+      "Q31-1a",
+      "Q31-2",
+      "Q31-2a",
+      "Q31-3",
+      "Q31-3a",
+      "Q31-1b",
+      "Q31-2b",
+      "Q31-3b",
+      "Q32-1",
+      "Q32-1a",
+      "Q32-2",
+      "Q32-2a",
+      "Q32-3",
+      "Q32-3a",
+      "Q32-1b",
+      "Q32-2b",
+      "Q32-3b",
+      "Q33-1",
+      "Q33-1a",
+      "Q33-2",
+      "Q33-2a",
+      "Q33-3",
+      "Q33-3a",
+      "Q33-1b",
+      "Q33-2b",
+      "Q33-3b",
+      "Q34-1",
+      "Q34-1a",
+      "Q34-2",
+      "Q34-2a",
+      "Q34-3",
+      "Q34-3a",
+      "Q34-1b",
+      "Q34-2b",
+      "Q34-3b",
+      "Q35-1",
+      "Q35-1a",
+      "Q35-2",
+      "Q35-2a",
+      "Q35-3",
+      "Q35-3a",
+      "Q35-1b",
+      "Q35-2b",
+      "Q35-3b",
+      "Q36-1",
+      "Q36-1a",
+      "Q36-2",
+      "Q36-2a",
+      "Q36-3",
+      "Q36-3a",
+      "Q36-1b",
+      "Q36-2b",
+      "Q36-3b",
+      "Q37-1",
+      "Q37-1a",
+      "Q37-2",
+      "Q37-2a",
+      "Q37-3",
+      "Q37-3a",
+      "Q37-1b",
+      "Q37-2b",
+      "Q37-3b",
+      "Q38-1",
+      "Q38-1a",
+      "Q38-2",
+      "Q38-2a",
+      "Q38-3",
+      "Q38-3a",
+      "Q38-1b",
+      "Q38-2b",
+      "Q38-3b",
+      "Q39-1",
+      "Q39-1a",
+      "Q39-2",
+      "Q39-2a",
+      "Q39-3",
+      "Q39-3a",
+      "Q39-1b",
+      "Q39-2b",
+      "Q39-3b",
+      "Q40-1",
+      "Q40-1a",
+      "Q40-2",
+      "Q40-2a",
+      "Q40-3",
+      "Q40-3a",
+      "Q40-1b",
+      "Q40-2b",
+      "Q40-3b"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "Q01-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 회원",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q01-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "필요한 열",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q01-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이름 별칭",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q01-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "금액 별칭",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q01-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "도시 목록",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q01-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "주문 회원",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q01-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "응답 열 순서",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q01-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재고 가치",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q01-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상태 조합",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q02-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "활성 회원",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q02-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "경계 포함",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q02-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "서울의 활성 회원",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q02-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 상태",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q02-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "지역 선택",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q02-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "가격 범위",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q02-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "취소 제외",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q02-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "한정된 지역",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q02-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "대상 회원 제외",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q03-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이름 순서",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q03-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "가격 역순",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q03-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "큰 금액 먼저",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q03-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원별 순서",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q03-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "첫 두 명",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q03-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 번째 페이지",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q03-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제일 역순",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q03-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "도시별 목록",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q03-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "최신 결제 다음 목록",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q04-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연락처 누락",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q04-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연락 가능",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q04-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "도시 기본값",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q04-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "0을 빈 값으로",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q04-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "활성 구분",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q04-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "주문 구간",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q04-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "보완 필요",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q04-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "대체 순서",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q04-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "보충 우선순위",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q05-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "접두사 검색",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q05-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "길이와 끝 글자",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q05-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "할인 가격",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q05-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "삼등분",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q05-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "월 단위 조회",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q05-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "배송 예정일",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q05-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "코드 생성",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q05-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "구성 비율",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q05-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 월 목록",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q06-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원 등록",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q06-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 회원 등록",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q06-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "활성 회원 사본",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q06-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재고 보충 사본",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q06-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중복 건너뛰기",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q06-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중복 재고 합산",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q06-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "등록 결과 반환",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q06-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 번 나눠 등록",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q06-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "신규와 기존 처리",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q07-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "단일 재고 증가",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q07-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "품절 보충",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q07-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "보류 주문 취소",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q07-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기간 한정",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q07-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "단일 상세 제거",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q07-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "삭제한 항목 반환",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q07-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "조건부 보충",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q07-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원 상태 반영",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q07-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "취소 주문 정리",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q08-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 회원 수",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q08-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이메일 수",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q08-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "주문 합계",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q08-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 통계",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q08-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 상태 집계",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q08-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "금액 분리",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q08-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "고객 수",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q08-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재고 평가",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q08-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "빈 집합 보완",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q09-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원별 건수",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q09-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제액 합계",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q09-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "반복 주문",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q09-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "우수 고객",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q09-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상태별 건수",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q09-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "도시별 활성 수",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q09-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 열 그룹",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q09-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다중 조건",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q09-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상위 두 고객",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q10-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "주문자 확인",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q10-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "서울 주문",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q10-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상세 목록",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q10-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "행별 금액",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q10-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 주문 수",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q10-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "주문별 합계 대조",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q10-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "활성 회원 결제",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q10-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상품별 판매",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q10-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원별 실매출",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q11-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 회원 주문",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q11-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "미주문자",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q11-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "0건도 포함",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q11-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 없는 회원도 표시",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q11-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "같은 도시 쌍",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q11-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "가격 조합",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q11-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 없는 회원",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q11-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "보류 현황",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q11-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "동일 결제액 찾기",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q12-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "평균 초과",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q12-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "최고가 상품",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q12-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "구매 이력",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q12-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 미경험",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q12-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원별 최대 주문",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q12-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "다른 표본에도 적용"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "개인 평균 초과",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q12-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "조건별 평균",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q12-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 중 보류",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q12-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "마지막 결제",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q13-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "합집합 · 회원 상태",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q13-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "합집합 · 활성 대조",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q13-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "교집합 · 회원 상태",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q13-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "교집합 · 활성 대조",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q13-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "차집합 · 회원 상태",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q13-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "차집합 · 활성 대조",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q13-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "합집합 · 기간 비교",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q13-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "교집합 · 기간 비교",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q13-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "차집합 · 기간 비교",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q14-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 추출",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q14-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "집계 후 선별",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q14-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "주문 요약",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q14-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "차액 확인",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q14-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "수열 생성",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q14-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기간 생성",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q14-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "집계 재사용",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q14-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "활성 고객 보고",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q14-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "빈 날짜 채우기",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q15-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "고유 순번",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q15-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "공동 순위",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q15-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원별 순번",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q15-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원 총액 표시",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q15-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "누적 주문",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q15-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "직전 금액",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q15-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연속 순위",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q15-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상위 두 건",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q15-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 변화량",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q16-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "메모 테이블",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q16-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기본 상태 지정",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q16-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "열 확장",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q16-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "열 이름 변경",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q16-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 뷰",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q16-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "뷰 조회",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q16-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기본값 검증",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q16-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "테이블 이관",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q16-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "원본 반영",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q17-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "고유 태그",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q17-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중복 거절",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q17-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재고 음수 거절",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q17-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "잔액 검증",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q17-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "참조 삭제 거절",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q17-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원별 태그",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q17-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "누락 값 복구",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q17-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "범위 설계",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q17-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "복합키 검증",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q18-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원 인덱스",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q18-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "열 순서 확인",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q18-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 탐색",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q18-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "인덱스 탐색",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q18-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 조건 검색",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q18-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "첫 열 검색",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q18-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중복 경로 제거",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q18-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "계획 전후 비교",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q18-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "접두사 비교",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q19-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기간 탐색",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q19-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "함수와 범위 비교",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q19-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "인덱스만 읽기",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q19-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "금액까지 포함",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q19-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이후 주문 조회",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q19-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "역순 목록",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q19-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "범위 결과 검증",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q19-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "계획과 값 검증",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q19-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "탐색 결과 대조",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q20-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "변경 확정",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q20-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "변경 취소",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q20-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이체 완료",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q20-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이체 방향 전환",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q20-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "실패 후 취소",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q20-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "부분 반영 방지",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q20-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전후 확인",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q20-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "총액 불변 확인",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q20-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "복구 후 재시도",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q21-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "추가 작업만 취소",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q21-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "추가 작업 확정",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q21-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "안쪽 취소",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q21-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "바깥쪽 취소",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q21-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "시도 취소",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q21-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다른 금액 재시도",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q21-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 취소 범위",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q21-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재작업",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q21-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전체 복구",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q22-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다른 연결 조회",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q22-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "변경 공개 전",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q22-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "같은 계좌 선점",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q22-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "해제 후 재시도",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q22-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "같은 세션 읽기",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q22-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다른 세션 읽기",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q22-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 시점 관찰",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q22-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "서로 다른 계좌",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q22-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "원복 확인",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q23-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재고 차감",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q23-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "품절 처리",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q23-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "대기 상대",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q23-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 단계 대기",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q23-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "순환 참여자",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q23-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "가상 해소",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q23-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "마지막 수량 경쟁",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q23-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "도달 집합",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q23-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "해소 영향 실험",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q24-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "월별 매출",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q24-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상위 상품",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q24-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "정상 주문",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q24-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "잘못된 상품",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q24-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 조회 점검",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q24-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이체 감사",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q24-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "고객별 최고 주문",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q24-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "부분 복구 후 검증",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q24-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "장애 복구와 재개",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q25-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "빈 문자열 대체",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q25-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "공백 정리",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q25-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연락 가능 표시",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q25-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연락처 누락 수",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q25-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원 상태 번역",
+      "grade": "기초",
+      "kind": "기준"
+    },
+    {
+      "id": "Q25-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "누락 코드 치환",
+      "grade": "기초",
+      "kind": "변형"
+    },
+    {
+      "id": "Q25-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "모르는 도시",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q25-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "지역별 수신 가능자",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q25-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재고별 단가 비율",
+      "grade": "기초",
+      "kind": "응용"
+    },
+    {
+      "id": "Q26-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "한글 필드 길이",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q26-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "주문번호 정규화",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q26-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "접두 문자 분류",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q26-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "숫자 필드 환산",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q26-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "음수 절사",
+      "grade": "초급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q26-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "금액 양식",
+      "grade": "초급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q26-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전문 필드 만들기",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q26-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "작업 분할",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q26-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "수수료 반올림 시점",
+      "grade": "초급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q27-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "기준일 표기",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q27-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "전문 날짜 파싱",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q27-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "월말 이월",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q27-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "윤년 마감",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q27-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "월초 환산",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q27-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "직전 마감월",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q27-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "마감 직전 시각",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q27-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "잔여 개월 수",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q27-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결산월별 합계",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q28-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "변수 확인",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q28-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "바인드로 주문 찾기",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q28-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 건수",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q28-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "취소 건수",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q28-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "컬럼 확인",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q28-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "계좌 열 순서",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q28-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "조회 재사용",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q28-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "따옴표 포함 값",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q28-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "새 객체 비교",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q29-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "현재 번호",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q29-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "롤백 후 다음 번호",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q29-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "행과 키 조회",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q29-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "취소 후 재등록",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q29-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "절대 수량 반영",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q29-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중복 전송 검증",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q29-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "세션별 마지막 번호",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q29-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "시퀀스 속성 검사",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q29-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "신상품 재전송",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q30-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "고액순 두 건",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q30-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 상위 세 건",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q30-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이름 목록",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q30-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "도시별 목록",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q30-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "일련번호 생성",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q30-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "시작점 지정",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q30-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "가장 최근 대기 건",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q30-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "결제 이력 묶기",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q30-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "역방향 추적",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q31-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "단가 환산",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q31-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "수수료 차감",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q31-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "계좌 잔액 변수",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q31-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상품 가치 계산",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q31-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "경계 포함",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q31-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "표본별 판정",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q31-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "복합 반올림",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q31-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 열 받기",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q31-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "한도 초과",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q32-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연속 출력",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q32-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "짝수 변환",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q32-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "레코드 출력",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q32-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "대상 선별",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q32-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "없는 계좌",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q32-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "여러 건 조회 오류",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q32-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "누적 합",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q32-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "계좌 합산",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q32-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중복 등록 처리",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q33-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "소수 반올림 저장",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q33-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "음수 보정 금액",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q33-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "분류코드 분리",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q33-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "없는 코드 거절",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q33-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "생성 전 변경",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q33-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "인덱스 전후",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q33-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "자릿수 초과 거부",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q33-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연결 제약 확인",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q33-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "비우기와 복구",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q34-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "조회 전용 시작",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q34-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "쓰기 시도 거부",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q34-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "첫 작업자 점유",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q34-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "여러 행 점유",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q34-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "조건 충족",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q34-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "선행 출금 감지",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q34-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "마감 도중 커밋",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q34-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "해제 후 재수집",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q34-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "최신값으로 재시도",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q35-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "거래 건수와 행 수",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q35-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "차변 합계",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q35-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "거래별 차액",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q35-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "불일치 선별",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q35-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "순증감",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q35-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "차변과 대변 분리",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q35-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "한쪽 분개만 있는 거래",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q35-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "불일치 규모",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q35-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "계좌별 누적",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q36-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "배치별 검산",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q36-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재수신된 참조키",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q36-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "양쪽 금액 보기",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q36-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "차이만 추출",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q36-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "외부 누락",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q36-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "내부 누락",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q36-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "마지막 배치 채택",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q36-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "일치 합계",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q36-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "불일치 보고서",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q37-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "하루 마감",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q37-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "월간 검산",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q37-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중간 행 재개",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q37-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "거래 경계 재개",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q37-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "직전 합계",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q37-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "누적 차변",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q37-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "후속 월 분리",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q37-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "마지막 페이지",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q37-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "두 영업일 합산",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q38-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "회원명 축약",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q38-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "이메일 도메인만",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q38-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "공개 열 제한",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q38-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "명세 확인",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q38-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "고액 건 필터",
+      "grade": "중급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q38-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "재수신 근거",
+      "grade": "중급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q38-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "연락처 최소 표시",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q38-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "집계로 축소",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q38-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "수정 대상 근거",
+      "grade": "중급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q39-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "테이블과 데이터 보존",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중복 차단",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q39-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "다른 금액 충돌",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q39-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "한쪽 누락 보완",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q39-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "차액만 보완",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q39-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "상쇄 후 확인",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q39-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "가상 취소",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q39-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과",
+        "세션과 트랜잭션"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "저장점까지만 복구",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q39-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "보완 실험 취소",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q39-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "타 세션 검산",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q40-1",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "출금 모의실행",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q40-1a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "잔액 일치 경계",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q40-2",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "정상 전표",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q40-2a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "잘못된 대변",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q40-3",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "검산 후 반영",
+      "grade": "고급",
+      "kind": "기준"
+    },
+    {
+      "id": "Q40-3a",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "진행 중 조회",
+      "grade": "고급",
+      "kind": "변형"
+    },
+    {
+      "id": "Q40-1b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "한도 초과 오류",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q40-2b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "대변 교정 후 확정",
+      "grade": "고급",
+      "kind": "응용"
+    },
+    {
+      "id": "Q40-3b",
+      "initial": false,
+      "wrong": false,
+      "rejected": [
+        "조회·작업 결과"
+      ],
+      "pass": true,
+      "reset": false,
+      "replay": true,
+      "title": "중단 후 재개",
+      "grade": "고급",
+      "kind": "응용"
+    }
+  ]
+}
