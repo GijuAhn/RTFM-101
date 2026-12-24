@@ -1,29 +1,24 @@
 # RTFM-101
 
+**[웹에서 바로 실습하기](https://gijuahn.github.io/RTFM-101/)** · [전체 과제 검색](https://gijuahn.github.io/RTFM-101/#options)
+
+설치나 빌드, 로그인 없이 브라우저에서 시작한다. 첫 방문에는 웹 파일을 불러오며 실습 명령은 브라우저 안의 가상 환경에서 실행된다. 진도는 현재 브라우저에 저장된다.
+
 브라우저에서 터미널, Git, SSH, Docker, Network, SQL을 직접 다루는 한국어 실습장이다. **6개 트랙 138레벨 1,242개**로 구성했다. 각 레벨에서 세 가지 기술을 기준·변형·응용으로 한 번씩 연습한다. 과제마다 독립된 시작 상태, 확인할 결과와 보존 조건이 있다.
 
 | 주제 | 레벨 | 기준 | 변형 | 응용 | 합계 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| terminal-101 | 28 | 84 | 84 | 84 | 252 |
-| git-101 | 14 | 42 | 42 | 42 | 126 |
-| ssh-101 | 16 | 48 | 48 | 48 | 144 |
-| docker-101 | 20 | 60 | 60 | 60 | 180 |
-| network-101 | 20 | 60 | 60 | 60 | 180 |
-| sql-101 · Oracle | 40 | 120 | 120 | 120 | 360 |
+| [terminal-101](https://gijuahn.github.io/RTFM-101/#T01-1) | 28 | 84 | 84 | 84 | 252 |
+| [git-101](https://gijuahn.github.io/RTFM-101/#G01-1) | 14 | 42 | 42 | 42 | 126 |
+| [ssh-101](https://gijuahn.github.io/RTFM-101/#S01-1) | 16 | 48 | 48 | 48 | 144 |
+| [docker-101](https://gijuahn.github.io/RTFM-101/#D01-1) | 20 | 60 | 60 | 60 | 180 |
+| [network-101](https://gijuahn.github.io/RTFM-101/#N01-1) | 20 | 60 | 60 | 60 | 180 |
+| [sql-101 · Oracle](https://gijuahn.github.io/RTFM-101/#Q01-1) | 40 | 120 | 120 | 120 | 360 |
 | 전체 | 138 | 414 | 414 | 414 | 1,242 |
 
 ## 학습 시작
 
-**GitHub에서 소스를 받은 경우** Node.js 24 환경에서 아래 명령을 실행한다. [새 개발 환경](#새-개발-환경)에 전체 검증 절차가 있다.
-
-```sh
-npm ci --ignore-scripts
-npm run build
-```
-
-**실습을 시작하려면** Chrome이나 Edge에서 `dist/index.html`을 연다. 오프라인 ZIP을 받은 경우에는 압축을 모두 풀고 그 안의 `index.html`을 연다. 함께 제공된 파일은 같은 폴더에 둔다. 학습에는 별도의 계정, 셸, Git, 연결 대상 서버, Docker 데몬이나 데이터베이스 설치가 필요 없다. 브라우저가 파일 주소별로 저장 공간을 나눌 수 있으므로 같은 경로와 프로필을 사용하는 편이 좋다.
-
-저장소에는 소스와 검증 기록을 보관한다. 문서의 `dist/index.html#...` 링크는 빌드한 뒤 로컬에서 사용할 수 있다. 오프라인 배포본이 필요하면 빌드 후 PowerShell에서 `./tools/package.ps1`을 실행해 `dist/RTFM-101-1242.zip`을 만든다.
+위 표에서 원하는 트랙을 누르면 첫 과제가 열린다. [학습 홈](https://gijuahn.github.io/RTFM-101/#home)에서 레벨을 직접 선택할 수도 있다. 같은 브라우저와 프로필에서 웹 주소를 다시 열면 이어서 풀 수 있다. 오프라인 파일과 웹사이트의 진도는 각각 따로 저장된다.
 
 - 학습 홈에서 실습 시작을 선택하거나 레벨 선택으로 이동한다. 모든 레벨이 열려 있다. 다른 문제로 건너뛰면 미완료 기록은 그대로 남는다.
 - 예를 들어 terminal-101의 첫 입력은 `pwd`, git-101의 첫 입력은 `git init`이다. 화면의 `$`는 프롬프트이므로 입력에서 제외한다.
@@ -50,11 +45,11 @@ npm run build
 
 ## 프로그래밍 기본기
 
-터미널 [T23](dist/index.html#T23)부터 스크립트를 작성한다. 입력 조건을 확인하고 `bash run.sh`로 실행한 뒤 결과 확인을 누른다. 공개 입력에 맞춘 고정 출력은 다른 표본으로 다시 검사한다.
+터미널 [T23](https://gijuahn.github.io/RTFM-101/#T23)부터 스크립트를 작성한다. 입력 조건을 확인하고 `bash run.sh`로 실행한 뒤 결과 확인을 누른다. 공개 입력에 맞춘 고정 출력은 다른 표본으로 다시 검사한다.
 
-- [T23 순회와 경계값](dist/index.html#T23), [T24 자료구조](dist/index.html#T24)에서 정수·음수·빈 큐, 동률 정렬과 집계 조건을 바꿔 본다.
-- [T25 자동 테스트](dist/index.html#T25)에서 작성한 테스트는 정상 구현과 결함이 들어간 여러 구현에 각각 적용된다. [T26 디버깅](dist/index.html#T26)에서 잘못된 스크립트를 읽고 수정한다. [테스트 실행 예시](verification/program-tests.png)를 참고할 수 있다.
-- [T27 관측성](dist/index.html#T27)에서 추적 ID, 지연과 오류를 연결하고 민감한 필드를 줄인다. [T28 배치 자동화](dist/index.html#T28)에서 검사와 재개 지점을 구현하고 결과 파일이 재실행 시 중복되지 않는지 검증한다.
+- [T23 순회와 경계값](https://gijuahn.github.io/RTFM-101/#T23), [T24 자료구조](https://gijuahn.github.io/RTFM-101/#T24)에서 정수·음수·빈 큐, 동률 정렬과 집계 조건을 바꿔 본다.
+- [T25 자동 테스트](https://gijuahn.github.io/RTFM-101/#T25)에서 작성한 테스트는 정상 구현과 결함이 들어간 여러 구현에 각각 적용된다. [T26 디버깅](https://gijuahn.github.io/RTFM-101/#T26)에서 잘못된 스크립트를 읽고 수정한다. [테스트 실행 예시](verification/program-tests.png)를 참고할 수 있다.
+- [T27 관측성](https://gijuahn.github.io/RTFM-101/#T27)에서 추적 ID, 지연과 오류를 연결하고 민감한 필드를 줄인다. [T28 배치 자동화](https://gijuahn.github.io/RTFM-101/#T28)에서 검사와 재개 지점을 구현하고 결과 파일이 재실행 시 중복되지 않는지 검증한다.
 
 ## 백엔드 트랙 사용법
 
@@ -62,12 +57,12 @@ npm run build
 
 | 순서 | 시작하기 | 다음에 연습할 내용 | 종합 과제 |
 | --- | --- | --- | --- |
-| 03 SSH | [S01-1](dist/index.html#S01-1)에서 `hostname`으로 현재 위치 확인 | 가상 서버 접속과 종료, 포트·계정·키·설정, 전송·동기화, 점프 서버, 로컬 전달 | [S16](dist/index.html#S16) 여러 서버의 배포와 복구 |
-| 04 Docker | [D01-1](dist/index.html#D01-1)에서 `docker images` | 실행·교체·로그·환경, 마운트와 네트워크, Dockerfile, Compose, 이미지 보관, 서비스 준비 | [D20](dist/index.html#D20) 버전 전환과 롤백 |
-| 05 Network | [N01-1](dist/index.html#N01-1)에서 `ip address` | 경로·소켓, DNS와 이름 재정의, HTTP·REST, HTTPS·쿠키·CORS·캐시, 중계 장애와 로그, JSON 계약 | [N20](dist/index.html#N20) 응답 유실 뒤 멱등 처리 |
-| 06 Oracle SQL | [Q01-1](dist/index.html#Q01-1)에서 `SELECT * FROM users` | 조회·변경, 집계·조인, CTE·윈도 함수, 스키마·제약조건, 인덱스·실행 계획, PL/SQL, 행 잠금, 원장 대사 | [Q40](dist/index.html#Q40) 금융 이체와 장애 복구 |
+| 03 SSH | [S01-1](https://gijuahn.github.io/RTFM-101/#S01-1)에서 `hostname`으로 현재 위치 확인 | 가상 서버 접속과 종료, 포트·계정·키·설정, 전송·동기화, 점프 서버, 로컬 전달 | [S16](https://gijuahn.github.io/RTFM-101/#S16) 여러 서버의 배포와 복구 |
+| 04 Docker | [D01-1](https://gijuahn.github.io/RTFM-101/#D01-1)에서 `docker images` | 실행·교체·로그·환경, 마운트와 네트워크, Dockerfile, Compose, 이미지 보관, 서비스 준비 | [D20](https://gijuahn.github.io/RTFM-101/#D20) 버전 전환과 롤백 |
+| 05 Network | [N01-1](https://gijuahn.github.io/RTFM-101/#N01-1)에서 `ip address` | 경로·소켓, DNS와 이름 재정의, HTTP·REST, HTTPS·쿠키·CORS·캐시, 중계 장애와 로그, JSON 계약 | [N20](https://gijuahn.github.io/RTFM-101/#N20) 응답 유실 뒤 멱등 처리 |
+| 06 Oracle SQL | [Q01-1](https://gijuahn.github.io/RTFM-101/#Q01-1)에서 `SELECT * FROM users` | 조회·변경, 집계·조인, CTE·윈도 함수, 스키마·제약조건, 인덱스·실행 계획, PL/SQL, 행 잠금, 원장 대사 | [Q40](https://gijuahn.github.io/RTFM-101/#Q40) 금융 이체와 장애 복구 |
 
-실습을 중단해도 입력이 끝난 단계부터 이어서 시도할 수 있다. [S08-2](dist/index.html#S08-2)에서 SFTP에 접속한 상태, [D15-3b](dist/index.html#D15-3b)에서 프로젝트를 내리고 볼륨을 남긴 상태, [N18-2b](dist/index.html#N18-2b)에서 502를 해결하고 504를 조사하는 상태, [Q24-3b](dist/index.html#Q24-3b)에서 A의 트랜잭션을 열고 B의 잠금 요청이 거절된 상태를 복원한다. [T25-1b](dist/index.html#T25-1b) 테스트 파일, [N20-2b](dist/index.html#N20-2b) 응답 유실, [Q34-1b](dist/index.html#Q34-1b) 읽기 전용 조회와 [Q40-3b](dist/index.html#Q40-3b) 이체 도중의 상태도 반복 검사한다.
+실습을 중단해도 입력이 끝난 단계부터 이어서 시도할 수 있다. [S08-2](https://gijuahn.github.io/RTFM-101/#S08-2)에서 SFTP에 접속한 상태, [D15-3b](https://gijuahn.github.io/RTFM-101/#D15-3b)에서 프로젝트를 내리고 볼륨을 남긴 상태, [N18-2b](https://gijuahn.github.io/RTFM-101/#N18-2b)에서 502를 해결하고 504를 조사하는 상태, [Q24-3b](https://gijuahn.github.io/RTFM-101/#Q24-3b)에서 A의 트랜잭션을 열고 B의 잠금 요청이 거절된 상태를 복원한다. [T25-1b](https://gijuahn.github.io/RTFM-101/#T25-1b) 테스트 파일, [N20-2b](https://gijuahn.github.io/RTFM-101/#N20-2b) 응답 유실, [Q34-1b](https://gijuahn.github.io/RTFM-101/#Q34-1b) 읽기 전용 조회와 [Q40-3b](https://gijuahn.github.io/RTFM-101/#Q40-3b) 이체 도중의 상태도 반복 검사한다.
 
 [응답 유실 후 재시도 화면](verification/network-retry.png)과 [Oracle 원장과 명세 대사 화면](verification/oracle-ledger.png)에서 한 요청의 접수 상태와 원장 검증을 각각 연습할 수 있다. 두 실습의 데이터는 독립적이다.
 
@@ -76,50 +71,52 @@ npm run build
 [Oracle 실습 가이드](verification/ORACLE.md)에 40레벨 권장 순서, 실행 예제와 대조한 Oracle Database 19c 문서, 실습기가 지원하는 범위를 정리했다. 처음 시작하면 Q01~05에 이어 Q25~27의 전용 함수를 익힌 뒤 다시 Q06으로 돌아오는 순서를 권한다.
 
 1. [SQL 실행 화면](verification/sql-window.png)의 열 목록을 확인한다. `DESC orders`로 자료형을 살펴보고 `SELECT 1 FROM dual`로 첫 식을 실행한다. Shift+Enter로 줄을 바꾸고 Enter로 실행한다.
-2. 일반 SQL은 세미콜론으로 구분한다. 한 번의 제출 중 오류가 나면 뒤의 문장은 실행하지 않는다. 변수 선언, `EXEC`, `PRINT`와 세션 전환은 한 번에 하나씩 입력한다. [Q31](dist/index.html#Q31)부터 PL/SQL 익명 블록은 `END;`까지 한 번에 제출한다.
+2. 일반 SQL은 세미콜론으로 구분한다. 한 번의 제출 중 오류가 나면 뒤의 문장은 실행하지 않는다. 변수 선언, `EXEC`, `PRINT`와 세션 전환은 한 번에 하나씩 입력한다. [Q31](https://gijuahn.github.io/RTFM-101/#Q31)부터 PL/SQL 익명 블록은 `END;`까지 한 번에 제출한다.
 3. 첫 DML부터 변경 내용을 모아 `COMMIT`이나 `ROLLBACK`으로 마친다. 부분 복구에는 `SAVEPOINT review`와 `ROLLBACK TO review`를 사용한다. DDL은 진행 중인 변경을 커밋한다.
-4. [Q22](dist/index.html#Q22)부터 `.session A`, `.session B`로 세션을 전환한다. [Q23](dist/index.html#Q23)은 `CONNECT BY NOCYCLE`로 대기 관계를 분석한다. [Q34](dist/index.html#Q34)는 읽기 전용 거래와 행 잠금을 비교한다.
+4. [Q22](https://gijuahn.github.io/RTFM-101/#Q22)부터 `.session A`, `.session B`로 세션을 전환한다. [Q23](https://gijuahn.github.io/RTFM-101/#Q23)은 `CONNECT BY NOCYCLE`로 대기 관계를 분석한다. [Q34](https://gijuahn.github.io/RTFM-101/#Q34)는 읽기 전용 거래와 행 잠금을 비교한다.
 5. 채점은 열 순서와 값, 지정한 정렬·별칭·기능, 테이블과 제약·인덱스, 보존 데이터, 세션별 진행 상태를 대조한다. 첫 표본 통과 후 데이터가 바뀐 두 번째 표본에 풀이를 재실행한다. 마지막 조회 결과도 유지해야 한다.
 
 ## 자주 쓰는 명령과 옵션 연습
 
-[옵션 연습](dist/index.html#options)에서 1,242개 전체를 명령어·옵션·한국어 제목·ID로 검색하거나 아래 레벨로 바로 이동한다. 예를 들어 `cp -pr`로 검색하면 초급의 세 과제와 중급의 팀 소유권 과제를 함께 볼 수 있다. `unlink`는 아래 순서로 직접 연습할 수 있다.
+[옵션 연습](https://gijuahn.github.io/RTFM-101/#options)에서 1,242개 전체를 명령어·옵션·한국어 제목·ID로 검색하거나 아래 레벨로 바로 이동한다. 예를 들어 `cp -pr`로 검색하면 초급의 세 과제와 중급의 팀 소유권 과제를 함께 볼 수 있다. `unlink`는 아래 순서로 직접 연습할 수 있다.
 
-1. [T15-1](dist/index.html#T15-1)에서 이름이 비슷한 파일 중 잠금 파일 한 개만 제거한다.
-2. [T15-1a](dist/index.html#T15-1a)에서 배포 디렉터리를 가리키는 이름만 해제하고 다른 링크로 같은 내용을 확인한다.
-3. [T15-1b](dist/index.html#T15-1b)에서 끊어진 링크를 조사하고 하이픈으로 시작하는 이름을 안전하게 처리한다.
-4. [T15-2b](dist/index.html#T15-2b)에서 하드 링크 수를 확인하고 원래 이름을 지운 뒤 남은 이름으로 읽는다.
+1. [T15-1](https://gijuahn.github.io/RTFM-101/#T15-1)에서 이름이 비슷한 파일 중 잠금 파일 한 개만 제거한다.
+2. [T15-1a](https://gijuahn.github.io/RTFM-101/#T15-1a)에서 배포 디렉터리를 가리키는 이름만 해제하고 다른 링크로 같은 내용을 확인한다.
+3. [T15-1b](https://gijuahn.github.io/RTFM-101/#T15-1b)에서 끊어진 링크를 조사하고 하이픈으로 시작하는 이름을 안전하게 처리한다.
+4. [T15-2b](https://gijuahn.github.io/RTFM-101/#T15-2b)에서 하드 링크 수를 확인하고 원래 이름을 지운 뒤 남은 이름으로 읽는다.
 
 | 레벨 | 세 가지 연습 주제 | 자주 쓰는 옵션과 조합 |
 | --- | --- | --- |
-| [초급] [T11 권한](dist/index.html#T11) | 숨긴 파일과 폴더 권한 조사, 숫자·기호·참조 변경, 재귀 권한 정리 | `ls -la`, `ls -ld`, `stat -c`, `chmod 640`, `chmod g+w,o-rwx`, `--reference`, `-R g+rX` |
-| [초급] [T12 복사](dist/index.html#T12) | 속성 보존, 기존 트리 병합과 충돌 회피, 생성 정책과 이동 | `cp -p`, `-pr`, `-a`, `-n`, `-v`, `-T`, `mkdir -pm`, `mv -nv`, `umask 027` |
-| [중급] [T13 검색](dist/index.html#T13) | 파일명·종류·깊이, 단어·문자열·재귀 검색, 일부 구간과 문맥 | `find -type -name -maxdepth -iname -print0`, `xargs -0`, `grep -inw`, `-nFv`, `-rilE`, `-C`, `head -n`, `tail -n +2`, `wc -l` |
-| [중급] [T14 텍스트](dist/index.html#T14) | 선택 출력과 백업 편집, 필드·정렬·빈도, 변경 비교와 기록 | `sed -n`, `-i.bak`, `-E`, `cut -d -f`, `sort -t -k`, `uniq -c`, `-d`, `diff -u`, `-q`, `tee -a` |
-| [초급] [T15 링크](dist/index.html#T15) | 단일 파일·디렉터리 링크·끊어진 링크 제거, 링크 전환, 정리 범위 판단 | `unlink --`, `ln -sfn`, `readlink -f`, `realpath`, `stat -c %h`, `rmdir -p`, `rm -f`, `rm -r` |
-| [중급] [T16 소유권과 용량](dist/index.html#T16) | 사용자·그룹, 크기·수정 시각, 오래된 파일 조사 | `id -Gn`, `chgrp`, `chown -R`, `df -hT`, `du -sh`, `ls -lhtr`, `find -mtime -empty` |
-| [중급] [T17 백업](dist/index.html#T17) | 트리 보관과 선택 복구, 압축 로그 읽기, 손상 검출과 재검사 | `tar -czf`, `-tzf`, `-xzf -C`, `gzip -k`, `gzip -dc`, `zcat`, `sha256sum -c` |
-| [고급] [T18 서비스 진단](dist/index.html#T18) | 프로세스 식별, 실패 원인 확인과 복구, 자원·로그 관찰 | `ps -eo`, `pgrep -af`, `kill -TERM`, `systemctl`, `journalctl -u -p`, `free -h`, `tail -f` |
-| [초급] [T19 셸](dist/index.html#T19) | 경로 조작, 환경 변수 범위, 명령 조회와 검색 | `cd -`, `dirname`, `basename`, `mktemp -d`, `export`, `printenv`, `env`, `source`, `history`, `rg` |
-| [중급] [T20 데이터](dist/index.html#T20) | 열별 집계, 파일 결합과 집합 비교, 내장 응답에서 JSON 추출 | `awk -F`, `tr -s`, `paste -d`, `comm -12`, `curl -IL`, `-fsS`, `jq -r` |
-| [중급] [T21 Vim](dist/index.html#T21) | 행 복사와 이동, 단어 재편집, 범위 지정 치환 | `yy`, `p`, `P`, `J`, `dw`, `ciw`, `:%s`, `:2,3s` |
-| [중급] [T22 배포 사본 검증](dist/index.html#T22) | 비트 조건에 따른 조사, 소유권·링크 복제, 크기 단위와 경로 보존 | `find -perm`, `-exec`, `cp -pr`, `-pn`, `-a`, `du -shc`, `sort -hr`, `cut -f2` |
-| [초급] [G11 Git](dist/index.html#G11) | 브랜치와 준비 상태 확인, 변경 범위 지정, 경로·문자열·참조 조회 | `status -sb`, `diff --cached --name-status`, `--name-only`, `add -u`, `-A`, `commit -am`, `log --oneline -n`, `-S -p`, `--graph --decorate --all` |
-| [초급] [G12 추적과 정리](dist/index.html#G12) | 무시 규칙, 추적 해제, 미리보기와 정리 | `check-ignore -v`, `status --ignored`, `ls-files -o`, `rm --cached`, `clean -nd`, `-fdX` |
-| [중급] [G13 작업 조정](dist/index.html#G13) | 임시 보관, 커밋 조정과 선택 복구, 원격 동기화 | `stash push -u`, `apply --index`, `reset --soft`, `--mixed`, `restore -SW`, `fetch --prune`, `pull --ff-only`, `branch -d` |
-| [중급] [G14 변경 조사](dist/index.html#G14) | 검색 위치와 작업 상태 비교, 행별 기여와 작성자 조사 | `grep -n`, `--cached`, `blame -L`, `diff --stat`, `log --author --grep -i` |
+| [초급] [T11 권한](https://gijuahn.github.io/RTFM-101/#T11) | 숨긴 파일과 폴더 권한 조사, 숫자·기호·참조 변경, 재귀 권한 정리 | `ls -la`, `ls -ld`, `stat -c`, `chmod 640`, `chmod g+w,o-rwx`, `--reference`, `-R g+rX` |
+| [초급] [T12 복사](https://gijuahn.github.io/RTFM-101/#T12) | 속성 보존, 기존 트리 병합과 충돌 회피, 생성 정책과 이동 | `cp -p`, `-pr`, `-a`, `-n`, `-v`, `-T`, `mkdir -pm`, `mv -nv`, `umask 027` |
+| [중급] [T13 검색](https://gijuahn.github.io/RTFM-101/#T13) | 파일명·종류·깊이, 단어·문자열·재귀 검색, 일부 구간과 문맥 | `find -type -name -maxdepth -iname -print0`, `xargs -0`, `grep -inw`, `-nFv`, `-rilE`, `-C`, `head -n`, `tail -n +2`, `wc -l` |
+| [중급] [T14 텍스트](https://gijuahn.github.io/RTFM-101/#T14) | 선택 출력과 백업 편집, 필드·정렬·빈도, 변경 비교와 기록 | `sed -n`, `-i.bak`, `-E`, `cut -d -f`, `sort -t -k`, `uniq -c`, `-d`, `diff -u`, `-q`, `tee -a` |
+| [초급] [T15 링크](https://gijuahn.github.io/RTFM-101/#T15) | 단일 파일·디렉터리 링크·끊어진 링크 제거, 링크 전환, 정리 범위 판단 | `unlink --`, `ln -sfn`, `readlink -f`, `realpath`, `stat -c %h`, `rmdir -p`, `rm -f`, `rm -r` |
+| [중급] [T16 소유권과 용량](https://gijuahn.github.io/RTFM-101/#T16) | 사용자·그룹, 크기·수정 시각, 오래된 파일 조사 | `id -Gn`, `chgrp`, `chown -R`, `df -hT`, `du -sh`, `ls -lhtr`, `find -mtime -empty` |
+| [중급] [T17 백업](https://gijuahn.github.io/RTFM-101/#T17) | 트리 보관과 선택 복구, 압축 로그 읽기, 손상 검출과 재검사 | `tar -czf`, `-tzf`, `-xzf -C`, `gzip -k`, `gzip -dc`, `zcat`, `sha256sum -c` |
+| [고급] [T18 서비스 진단](https://gijuahn.github.io/RTFM-101/#T18) | 프로세스 식별, 실패 원인 확인과 복구, 자원·로그 관찰 | `ps -eo`, `pgrep -af`, `kill -TERM`, `systemctl`, `journalctl -u -p`, `free -h`, `tail -f` |
+| [초급] [T19 셸](https://gijuahn.github.io/RTFM-101/#T19) | 경로 조작, 환경 변수 범위, 명령 조회와 검색 | `cd -`, `dirname`, `basename`, `mktemp -d`, `export`, `printenv`, `env`, `source`, `history`, `rg` |
+| [중급] [T20 데이터](https://gijuahn.github.io/RTFM-101/#T20) | 열별 집계, 파일 결합과 집합 비교, 내장 응답에서 JSON 추출 | `awk -F`, `tr -s`, `paste -d`, `comm -12`, `curl -IL`, `-fsS`, `jq -r` |
+| [중급] [T21 Vim](https://gijuahn.github.io/RTFM-101/#T21) | 행 복사와 이동, 단어 재편집, 범위 지정 치환 | `yy`, `p`, `P`, `J`, `dw`, `ciw`, `:%s`, `:2,3s` |
+| [중급] [T22 배포 사본 검증](https://gijuahn.github.io/RTFM-101/#T22) | 비트 조건에 따른 조사, 소유권·링크 복제, 크기 단위와 경로 보존 | `find -perm`, `-exec`, `cp -pr`, `-pn`, `-a`, `du -shc`, `sort -hr`, `cut -f2` |
+| [초급] [G11 Git](https://gijuahn.github.io/RTFM-101/#G11) | 브랜치와 준비 상태 확인, 변경 범위 지정, 경로·문자열·참조 조회 | `status -sb`, `diff --cached --name-status`, `--name-only`, `add -u`, `-A`, `commit -am`, `log --oneline -n`, `-S -p`, `--graph --decorate --all` |
+| [초급] [G12 추적과 정리](https://gijuahn.github.io/RTFM-101/#G12) | 무시 규칙, 추적 해제, 미리보기와 정리 | `check-ignore -v`, `status --ignored`, `ls-files -o`, `rm --cached`, `clean -nd`, `-fdX` |
+| [중급] [G13 작업 조정](https://gijuahn.github.io/RTFM-101/#G13) | 임시 보관, 커밋 조정과 선택 복구, 원격 동기화 | `stash push -u`, `apply --index`, `reset --soft`, `--mixed`, `restore -SW`, `fetch --prune`, `pull --ff-only`, `branch -d` |
+| [중급] [G14 변경 조사](https://gijuahn.github.io/RTFM-101/#G14) | 검색 위치와 작업 상태 비교, 행별 기여와 작성자 조사 | `grep -n`, `--cached`, `blame -L`, `diff --stat`, `log --author --grep -i` |
 
 ### 권한과 복사 연습 순서
 
-1. [T11-2](dist/index.html#T11-2)에서 8진수 권한을 익힌 뒤 [T11-3a](dist/index.html#T11-3a)에서 소문자 x와 대문자 X를 비교한다. 디렉터리에서 x는 경로 통과, 일반 파일에서는 실행을 뜻한다.
-2. [T12-2](dist/index.html#T12-2)에서 `cp -r src backup`을 실행하고 결과 확인을 누른다. 기본 마스크 022에서 새 폴더는 775에서 755로, team.txt는 664에서 644로 바뀐다.
+1. [T11-2](https://gijuahn.github.io/RTFM-101/#T11-2)에서 8진수 권한을 익힌 뒤 [T11-3a](https://gijuahn.github.io/RTFM-101/#T11-3a)에서 소문자 x와 대문자 X를 비교한다. 디렉터리에서 x는 경로 통과, 일반 파일에서는 실행을 뜻한다.
+2. [T12-2](https://gijuahn.github.io/RTFM-101/#T12-2)에서 `cp -r src backup`을 실행하고 결과 확인을 누른다. 기본 마스크 022에서 새 폴더는 775에서 755로, team.txt는 664에서 644로 바뀐다.
 3. **초기화** 후 `cp -pr src backup`을 실행한다. `ls -laR backup`과 `stat -c "%a %Y %n" src backup src/team.txt backup/team.txt`으로 권한과 수정 시각을 대조한다. 기존 backup이 남은 상태에서 폴더를 다시 복사하면 그 아래에 src가 생길 수 있다.
-4. [T12-2a](dist/index.html#T12-2a)는 이미 있는 폴더에 내용과 속성을 합치고, [T12-2b](dist/index.html#T12-2b)는 같은 이름의 기존 설정을 덮지 않도록 처리한다. 원본·사본의 파일 내용, 경로, 권한, 수정 시각, 숨긴 파일과 빈 디렉터리를 검사한다.
-5. [T16-1a](dist/index.html#T16-1a)에서 그룹 소유권을 조정한 뒤 [T22-2](dist/index.html#T22-2)에서 `stat -c "%U:%G %a %Y %n"`으로 소유자·그룹까지 대조한다. [T22-2a](dist/index.html#T22-2a)는 기존 파일의 보호, [T22-2b](dist/index.html#T22-2b)는 원본과 독립된 하드 링크 쌍과 상대 심볼릭 링크를 검사한다.
+4. [T12-2a](https://gijuahn.github.io/RTFM-101/#T12-2a)는 이미 있는 폴더에 내용과 속성을 합치고, [T12-2b](https://gijuahn.github.io/RTFM-101/#T12-2b)는 같은 이름의 기존 설정을 덮지 않도록 처리한다. 원본·사본의 파일 내용, 경로, 권한, 수정 시각, 숨긴 파일과 빈 디렉터리를 검사한다.
+5. [T16-1a](https://gijuahn.github.io/RTFM-101/#T16-1a)에서 그룹 소유권을 조정한 뒤 [T22-2](https://gijuahn.github.io/RTFM-101/#T22-2)에서 `stat -c "%U:%G %a %Y %n"`으로 소유자·그룹까지 대조한다. [T22-2a](https://gijuahn.github.io/RTFM-101/#T22-2a)는 기존 파일의 보호, [T22-2b](https://gijuahn.github.io/RTFM-101/#T22-2b)는 원본과 독립된 하드 링크 쌍과 상대 심볼릭 링크를 검사한다.
 
 같은 브라우저와 같은 주소를 사용하면 180개·225개·324개 버전의 기존 완료 ID는 유지된다. 1,026개판의 터미널·Git·SSH·Docker·Network 기록은 계속 사용한다. Q01~24의 ID는 유지하되 SQLite 때의 완료와 초안은 구버전용으로 보존한다. 새 Oracle SQL 과제는 별도 기록으로 시작한다. 구버전의 기록이 있으면 홈에서 해당 개수를 확인할 수 있다. 새 경로에서 파일을 열면 브라우저 정책에 따라 다른 저장 공간을 사용할 수 있다. [180개 대장](verification/base-180/RESULTS.md), [225개 대장](verification/base-225/RESULTS.md), [324개 대장](verification/base-324/RESULTS.md), [1,026개 대장](verification/base-1026/RESULTS.md)에 당시 검증 결과를 보존했다.
 
 ## 새 개발 환경
+
+[GitHub Pages 배포 설정](.github/workflows/pages.yml)은 `main`의 실습 소스, 빌드 설정이나 테스트가 바뀔 때 실행된다. 정적 검사와 과제 검증을 통과하면 빌드한 `dist` 폴더만 게시한다. [배포 기록](https://github.com/GijuAhn/RTFM-101/actions/workflows/pages.yml)에서 실행 결과를 확인하거나 `main`을 선택해 다시 배포할 수 있다.
 
 Node.js 24와 npm을 사용해 검증했다. 저장소 루트에서 실행한다. 첫 의존성 설치에는 npm 레지스트리 접근이 필요하다.
 
@@ -130,6 +127,8 @@ npm start
 ```
 
 [로컬 학습 홈](http://127.0.0.1:4173/#home)에서 연다. 서버는 루프백에 정적 학습 파일만 제공한다. 개발 서버를 쓰지 않아도 생성한 dist 폴더에서 직접 시작할 수 있다. 소스 수정 후 다시 빌드한다.
+
+오프라인으로 쓰려면 빌드 후 `dist/index.html`을 연다. PowerShell에서 `./tools/package.ps1`을 실행하면 `dist/RTFM-101-1242.zip`이 만들어진다. ZIP은 압축을 모두 풀고 같은 폴더에 파일을 둔 채 `index.html`을 연다.
 
 | 명령 | 확인 범위 |
 | --- | --- |

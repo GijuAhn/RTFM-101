@@ -367,3 +367,10 @@ node tools/release-check.js
 - npm run lint, npm test, npm run build, node tests/backend-ui.js .qa/reopen-1242, node tests/browser-edge.js, node tools/report.js, node tools/release-check.js 통과. Chrome의 복원 시나리오 8개와 화면·격리 12항목을 재실행하고 기존 1,242개 전수 검사 및 Edge 기록을 같은 빌드 지문으로 대조했다.
 - Windows 체크아웃에서 원문과 빌드 지문을 유지하도록 .gitattributes에 LF 규칙을 두고 README에 소스 설치 절차를 명시했다. 스테이징한 218개 파일을 git checkout-index로 새 폴더에 꺼내 npm ci --ignore-scripts --no-audit --no-fund와 npm run build를 실행했다. 원문과 자산 8개의 SHA256이 모두 일치했다. Git 인덱스의 파일 경로, 내용 일치, 민감 정보 패턴과 공백 오류를 검사했다. .gitignore에 따라 dist, .qa, node_modules는 커밋 대상에서 제외했다.
 - 커밋·푸시 결과는 git rev-parse HEAD와 git ls-remote origin refs/heads/main을 비교해 확인한다. 재개 시 두 값이 같으면 동일 변경을 다시 커밋하거나 푸시할 필요가 없다.
+
+## GitHub Pages 배포 시작 · 2026-12-25 KST
+
+- 첫 커밋 ca4790af093316ce4551640b6abdce84d2d0cc66이 원격 main과 일치함을 재확인했다. node tools/release-check.js로 1,242개 실습과 배포 자산 8개의 기존 검증 결과를 대조했다.
+- 요청에 따라 GijuAhn/RTFM-101에서 Pages를 GitHub Actions 방식으로 활성화했다. HTTPS가 강제되며 공개 주소는 https://gijuahn.github.io/RTFM-101/ 이다. 별도 도메인과 저장소 공개 범위는 변경하지 않았다.
+- .github/workflows/pages.yml은 main의 코드·구성·검사 변경 또는 수동 실행 시 Node.js 24로 의존성 설치, lint, 전체 테스트와 빌드 후 dist만 배포한다. 테스트 작업은 소스 읽기 권한만 갖고 배포 권한은 배포 작업만 사용한다. README의 웹 과제 링크 65개를 실제 목록과 대조했다.
+- 다음 확인은 Actions 빌드와 배포 성공, 공개 URL의 자산 및 여섯 트랙 입력·채점·진도 복원이다.
