@@ -1,0 +1,97 @@
+{
+  "url": "https://gijuahn.github.io/RTFM-101/",
+  "verifiedAt": "2026-12-24T15:54:13.345Z",
+  "sourceCommit": "d8d7b825836033c73cb3da36483ea8e3136b732e",
+  "workflowRun": "https://github.com/GijuAhn/RTFM-101/actions/runs/51618562767",
+  "engine": {
+    "passed": 1242,
+    "total": 1242
+  },
+  "browsers": [
+    {
+      "channel": "chrome",
+      "version": "160.0.8195.19"
+    },
+    {
+      "channel": "msedge",
+      "version": "159.0.4402.78"
+    }
+  ],
+  "catalog": {
+    "T": 252,
+    "G": 126,
+    "S": 144,
+    "D": 180,
+    "N": 180,
+    "Q": 360
+  },
+  "wrongResetSolutionReload": [
+    "T01-1",
+    "G01-1",
+    "S01-1",
+    "D01-1",
+    "N01-1",
+    "Q01-1",
+    "T25-1b",
+    "N20-2b",
+    "Q36-3b",
+    "Q40-3b"
+  ],
+  "draftAndHintRestored": [
+    "N20-2b",
+    "Q40-3b"
+  ],
+  "newTabCompletion": "Q01-1",
+  "fits375px": [
+    "home",
+    "options",
+    "T01-1",
+    "Q36-3b",
+    "N20-2b"
+  ],
+  "requestsOutsideSite": [],
+  "errors": [],
+  "manifest": "package-1242.json",
+  "assets": [
+    {
+      "name": "index.html",
+      "bytes": 935,
+      "sha256": "230c02a360418edfcd2425d59e0fe225082743501d35f1796c7e6d9afa57aa2f"
+    },
+    {
+      "name": "app.js",
+      "bytes": 7359242,
+      "sha256": "5c87c2c1d1891a0971a6712bb1387d8dc239815da8a99e994296c1fe63b7ac80"
+    },
+    {
+      "name": "style.css",
+      "bytes": 16001,
+      "sha256": "56b254238d4e2b06af0f6e5179a62aabad6fe257533a64d9696d5f01c5503ef3"
+    },
+    {
+      "name": "mono.woff2",
+      "bytes": 40404,
+      "sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "name": "sans.woff2",
+      "bytes": 2057688,
+      "sha256": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+    },
+    {
+      "name": "jetbrains-mono-LICENSE.txt",
+      "bytes": 4524,
+      "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b"
+    },
+    {
+      "name": "just-bash-LICENSE.txt",
+      "bytes": 10931,
+      "sha256": "014bb31e83d5c2e76aea1cc6e82217346ab41362f32cb355ad0f5c10aa0aeaff"
+    },
+    {
+      "name": "pretendard-LICENSE.txt",
+      "bytes": 4419,
+      "sha256": "b04538c9abec39a3db75108cf0af0fd9c77032fe8aa2cf38345b4d250e98e38e"
+    }
+  ]
+}

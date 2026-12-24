@@ -374,3 +374,11 @@ node tools/release-check.js
 - 요청에 따라 GijuAhn/RTFM-101에서 Pages를 GitHub Actions 방식으로 활성화했다. HTTPS가 강제되며 공개 주소는 https://gijuahn.github.io/RTFM-101/ 이다. 별도 도메인과 저장소 공개 범위는 변경하지 않았다.
 - .github/workflows/pages.yml은 main의 코드·구성·검사 변경 또는 수동 실행 시 Node.js 24로 의존성 설치, lint, 전체 테스트와 빌드 후 dist만 배포한다. 테스트 작업은 소스 읽기 권한만 갖고 배포 권한은 배포 작업만 사용한다. README의 웹 과제 링크 65개를 실제 목록과 대조했다.
 - 다음 확인은 Actions 빌드와 배포 성공, 공개 URL의 자산 및 여섯 트랙 입력·채점·진도 복원이다.
+
+## GitHub Pages 배포 완료 · 2026-12-25 KST
+
+- [공개 실습실](https://gijuahn.github.io/RTFM-101/)에서 로그인·설치·로컬 빌드 없이 시작할 수 있다. [과제 검색](https://gijuahn.github.io/RTFM-101/#options)과 개별 과제 링크도 같은 주소에서 동작한다. 진도는 브라우저 프로필별로 저장되며 오프라인 파일과 별개다.
+- main의 d8d7b825836033c73cb3da36483ea8e3136b732e를 배포한 [Actions 실행 51618562767](https://github.com/GijuAhn/RTFM-101/actions/runs/51618562767)에서 lint, 1,242개 과제의 초기 상태·오답·정답·초기화·재실행 검사, 기존 ID 보존 검사, 빌드, 업로드 및 배포가 모두 통과했다.
+- HTTPS 홈 응답은 200이었다. 공개된 파일 8개의 크기와 SHA-256이 [오프라인 배포본](verification/package-1242.json)과 모두 일치했다. Chrome과 Edge에서 각각 6개 트랙의 검색 결과 1,242건을 대조했다. 공개 사이트의 대표 과제 10개씩에서 오답 거절, 초기화, 풀이와 채점, 새로고침 후 완료 복원을 확인했다.
+- 두 브라우저에서 N20-2b와 Q40-3b 중간 입력·힌트 복원, Q36-3b 대사 결과, 새 탭의 Q01-1 완료 표시, 375px 화면 5종의 문서 폭을 확인했다. 검사한 실습 화면에서 사이트 외부 요청과 실행 오류는 없었다. [브라우저 버전·과제 목록·파일 지문](verification/pages.json)을 남겼다.
+- 이후 main에 실습 코드나 빌드·검사 구성 변경을 올리면 자동으로 검증 후 배포된다. 이번 결과 기록처럼 PROGRESS.md와 verification/만 갱신하면 재배포하지 않는다.
